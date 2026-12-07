@@ -1339,10 +1339,11 @@
             semantics whatsoever.  The base unit kilogram is one of the oddities
             of the SI: if the gram would have been chosen as a base units the CGPM
             could have saved the rather annoying exception of the prefixing rules
-            with the kilogram. At times where we have to multiply the wavelength
-            of excited krypton-86 atoms by 1650763.73 to yield one meter, it seems
-            trivial to divide the prototype of the kilogram by thousand to yield a
-            base unit gram.
+            with the kilogram. Even historically, when the meter was defined by
+            1650763.73 wavelengths of excited krypton-86 radiation and the
+            kilogram by a physical prototype (prior to the constant-based 2019 SI
+            redefinition), it seemed trivial to divide the kilogram by a thousand
+            to yield a base unit gram.
           </p>
           <p>
             The rationale for removing the mole from the base is that the mole is
@@ -1567,7 +1568,7 @@
           <u:unit id="200162" Code="mo" CODE="MO" isMetric="no"><name>month</name><printSymbol>mo</printSymbol><property>time</property><value Unit="mo_j" UNIT="MO_J" value="1">1</value></u:unit>
           <u:unit id="200170" Code="t" CODE="TNE" isMetric="yes"><name>tonne</name><printSymbol>t</printSymbol><property>mass</property><value Unit="kg" UNIT="KG" value="1e3">1 &mult; 10<sup>3</sup></value></u:unit>
           <u:unit id="200180" Code="bar" CODE="BAR" isMetric="yes"><name>bar</name><printSymbol>bar</printSymbol><property>pressure</property><value Unit="Pa" UNIT="PAL" value="1e5">1 &mult; 10<sup>5</sup></value></u:unit>
-          <u:unit id="200210" Code="u" CODE="AMU" isMetric="yes"><name>unified atomic mass unit</name><printSymbol>u</printSymbol><property>mass</property><value Unit="g" UNIT="G" value="1.66053906660e-24">1.66053906660 &mult; 10<sup>-24</sup></value></u:unit>
+          <u:unit id="200210" Code="u" CODE="AMU" isMetric="yes"><name>unified atomic mass unit</name><printSymbol>u</printSymbol><property>mass</property><value Unit="g" UNIT="G" value="1.66053906892e-24">1.66053906892 &mult; 10<sup>-24</sup></value></u:unit>          
           <u:unit id="200200" Code="eV" CODE="EV" isMetric="yes"><name>electronvolt</name><printSymbol>eV</printSymbol><property>energy</property><value Unit="[e].V" UNIT="[E].V" value="1">1</value></u:unit>
           <u:unit id="200220" Code="AU" CODE="ASU" isMetric="no"><name>astronomic unit</name><printSymbol>AU</printSymbol><property>length</property><value Unit="m" UNIT="M" value="149597870700">149597870700</value></u:unit>
           <u:unit id="200230" Code="pc" CODE="PRS" isMetric="yes"><name>parsec</name><printSymbol>pc</printSymbol><property>length</property><value Unit="m" UNIT="M" value="3.085678e16">3.085678 &mult; 10<sup>16</sup></value></u:unit>
@@ -1624,7 +1625,7 @@
             second based on a standardized historical tropical year (see below)
             which was later (13th CGPM 1967-1968) replaced by frequency
             measurement. Thus the second came to be the base unit of time and the
-            day is now 864000&nbsp;s exactly with the <emph>Universal Coordinated
+            day is now 86400&nbsp;s exactly with the <emph>Universal Coordinated
               Time</emph> (UTC) adding leap seconds every now and then.
           </p>
           <p>
@@ -1717,11 +1718,11 @@
           <u:unit id="300010" Code="[c]" CODE="[C]" isMetric="yes"><name>velocity of light</name><printSymbol><i>c</i></printSymbol><property>velocity</property><value Unit="m/s" UNIT="M/S" value="299792458">299792458</value></u:unit>
           <u:unit id="300020" Code="[h]" CODE="[H]" isMetric="yes"><name>Planck constant</name><printSymbol><i>h</i></printSymbol><property>action</property><value Unit="J.s" UNIT="J.S" value="6.62607015e-34">6.62607015 &mult; 10<sup>-34</sup></value></u:unit>
           <u:unit id="300021" Code="[k]" CODE="[K]" isMetric="yes"><name>Boltzmann constant</name><printSymbol><i>k</i></printSymbol><property>(unclassified)</property><value Unit="J/K" UNIT="J/K" value="1.380649e-23">1.380649 &mult; 10<sup>-23</sup></value></u:unit>
-          <u:unit id="300022" Code="[eps_0]" CODE="[EPS_0]" isMetric="yes"><name>permittivity of vacuum</name><printSymbol><i>&epsilon;<sub><r>0</r></sub></i></printSymbol><property>electric permittivity</property><value Unit="F/m" UNIT="F/M" value="8.854187817e-12">8.854187817 &mult; 10<sup>-12</sup></value></u:unit>
-          <u:unit id="300023" Code="[mu_0]" CODE="[MU_0]" isMetric="yes"><name>permeability of vacuum</name><printSymbol><i>&mu;<sub><r>0</r></sub></i></printSymbol><property>magnetic permeability</property><value Unit="4.[pi].10*-7.N/A2" UNIT="4.[PI].10*-7.N/A2" value="1">1</value></u:unit>
+          <u:unit id="300022" Code="[eps_0]" CODE="[EPS_0]" isMetric="yes"><name>permittivity of vacuum</name><printSymbol><i>&epsilon;<sub><r>0</r></sub></i></printSymbol><property>electric permittivity</property><value Unit="F/m" UNIT="F/M" value="8.8541878188e-12">8.8541878188 &mult; 10<sup>-12</sup></value></u:unit>
+          <u:unit id="300023" Code="[mu_0]" CODE="[MU_0]" isMetric="yes"><name>permeability of vacuum</name><printSymbol><i>&mu;<sub><r>0</r></sub></i></printSymbol><property>magnetic permeability</property><value Unit="N/A2" UNIT="N/A2" value="1.25663706127e-6">1.25663706127 &mult; 10<sup>-6</sup></value></u:unit>
           <u:unit id="200190" Code="[e]" CODE="[E]" isMetric="yes"><name>elementary charge</name><printSymbol><i>e</i></printSymbol><property>electric charge</property><value Unit="C" UNIT="C" value="1.602176634e-19">1.602176634 &mult; 10<sup>-19</sup></value></u:unit>
-          <u:unit id="300022" Code="[m_e]" CODE="[M_E]" isMetric="yes"><name>electron mass</name><printSymbol><i>m<sub><r>e</r></sub></i></printSymbol><property>mass</property><value Unit="kg" UNIT="kg" value="9.1093837139e-31">9.1093837139 &mult; 10<sup>-31</sup></value></u:unit>
-          <u:unit id="300023" Code="[m_p]" CODE="[M_P]" isMetric="yes"><name>proton mass</name><printSymbol><i>m<sub><r>p</r></sub></i></printSymbol><property>mass</property><value Unit="kg" UNIT="kg" value="1.67262192595e-27">1.67262192595 &mult; 10<sup>-27</sup></value></u:unit>
+          <u:unit id="300024" Code="[m_e]" CODE="[M_E]" isMetric="yes"><name>electron mass</name><printSymbol><i>m<sub><r>e</r></sub></i></printSymbol><property>mass</property><value Unit="kg" UNIT="KG" value="9.1093837139e-31">9.1093837139 &mult; 10<sup>-31</sup></value></u:unit>
+          <u:unit id="300025" Code="[m_p]" CODE="[M_P]" isMetric="yes"><name>proton mass</name><printSymbol><i>m<sub><r>p</r></sub></i></printSymbol><property>mass</property><value Unit="kg" UNIT="KG" value="1.67262192595e-27">1.67262192595 &mult; 10<sup>-27</sup></value></u:unit>
           <u:unit id="300029" Code="[G]" CODE="[GC]" isMetric="yes"><name>Newtonian constant of gravitation</name><printSymbol><i>G</i></printSymbol><property>(unclassified)</property><value Unit="m3.kg-1.s-2" UNIT="M3.KG-1.S-2" value="6.67430e-11">6.67430 &mult; 10<sup>-11</sup></value></u:unit>
           <u:unit id="300030" Code="[g]" CODE="[G]" isMetric="yes"><name>standard acceleration of free fall</name><printSymbol><i>g<sub>n</sub></i></printSymbol><property>acceleration</property><value Unit="m/s2" UNIT="M/S2" value="980665e-5">9.80665</value></u:unit>
           <u:unit id="600410" Code="atm" CODE="ATM" isMetric="no"><name>standard atmosphere</name><printSymbol>atm</printSymbol><property>pressure</property><value Unit="Pa" UNIT="PAL" value="101325">101325</value></u:unit>
@@ -1733,22 +1734,23 @@
           <p>
             This list is not complete. It does not list all constants but only
             those that are fundamental and from which many other constants can be
-            derived. The source of this table is <emph>The NIST Reference on
-              Constants, Units, and Uncertainty</emph> Version 2.1, 21 May 1998. NIST
-            Physics
-            Laboratory. <code>http://physics.nist.gov/cuu/Constants/index.html</code>
+            derived. The values in this table follow the 2019 redefinition of the
+            SI (BIPM <emph>SI Brochure</emph>, 9th edition) and the CODATA 2022
+            recommended values as published by <emph>The NIST Reference on
+              Constants, Units, and Uncertainty</emph>, NIST Physical Measurement
+            Laboratory. <code>https://physics.nist.gov/cuu/Constants/index.html</code>
           </p>
           <p>
             In the base system of &TUCUM;, the general gas constant <v>R</v> is
             identical to the Boltzmann constant <v>k</v>. In the SI both are related
             through <v>R</v> = <v>k</v> &mult; <v>N</v><sub>A</sub>, where
             <v>N</v><sub>A</sub> = 6.02214076 &mult; 10<sup>23</sup>&nbsp;/mol is
-            the Avogadro constant. Because &TUCUM; defines the mole to be the
-            dimensionless Avogadro number (number of particles in 1&nbsp;g of
-            <sup>12</sup>C itself, there is no difference anymore if the Boltzmann
+            the exact Avogadro constant. Because &TUCUM; defines the mole to be the
+            dimensionless Avogadro number (6.02214076 &mult; 10<sup>23</sup>
+            elementary entities), there is no difference anymore if the Boltzmann
             constant is given as <v>k</v> = 1.380649 &mult;
-            10<sup>23</sup>&nbsp;J/K or <v>R</v> =
-            8.314511&nbsp;J&nbsp;mol<sup>-1</sup>&nbsp;K<sup>-1</sup>.
+            10<sup>-23</sup>&nbsp;J/K or <v>R</v> =
+            8.31446261815324&nbsp;J&nbsp;mol<sup>-1</sup>&nbsp;K<sup>-1</sup>.
           </p>
         </comment>
         
@@ -1784,7 +1786,7 @@
           <u:unit id="400090" Code="Gb" CODE="GB" isMetric="yes"><name>Gilbert</name><printSymbol>Gb</printSymbol><property>magnetic tension</property><value Unit="Oe.cm" UNIT="OE.CM" value="1">1</value></u:unit>
           <u:unit id="400100" Code="sb" CODE="SB" isMetric="yes"><name>stilb</name><printSymbol>sb</printSymbol><property>lum. intensity density</property><value Unit="cd/cm2" UNIT="CD/CM2" value="1">1</value></u:unit>
           <u:unit id="400110" Code="Lmb" CODE="LMB" isMetric="yes"><name>Lambert</name><printSymbol>L</printSymbol><property>brightness</property><value Unit="cd/cm2/[pi]" UNIT="CD/CM2/[PI]" value="1">1</value></u:unit>
-          <u:unit id="400120" Code="ph" CODE="PHT" isMetric="yes"><name>phot</name><printSymbol>ph</printSymbol><property>illuminance</property><value Unit="lx" UNIT="LX" value="1e-4">1 &mult; 10<sup>-4</sup></value></u:unit>
+          <u:unit id="400120" Code="ph" CODE="PHT" isMetric="yes"><name>phot</name><printSymbol>ph</printSymbol><property>illuminance</property><value Unit="lx" UNIT="LX" value="1e4">1 &mult; 10<sup>4</sup></value></u:unit>
           <u:unit id="400130" Code="Ci" CODE="CI" isMetric="yes"><name>Curie</name><printSymbol>Ci</printSymbol><property>radioactivity</property><value Unit="Bq" UNIT="BQ" value="37e9">3.7 &mult; 10<sup>10</sup></value></u:unit>
           <u:unit id="400140" Code="R" CODE="ROE" isMetric="yes"><name>Roentgen</name><printSymbol>R</printSymbol><property>ion dose</property><value Unit="C/kg" UNIT="C/KG" value="2.58e-4">2.58 &mult; 10<sup>-4</sup></value></u:unit>
           <u:unit id="400160" Code="RAD" CODE="[RAD]" isMetric="yes"><name>radiation absorbed dose</name><printSymbol>RAD</printSymbol><property>energy dose</property><value Unit="erg/g" UNIT="ERG/G" value="100">100</value></u:unit>
@@ -4152,8 +4154,8 @@
             <td>kg/mol</td>
             <td/>
             <td>kilogram per mole</td>
-            <td/><!-- FIXME: there is something wrong with this as the number doesn't match what we had for the AMU -->
-            <td>1.66054018667494 &mult; 10<sup>-21</sup></td>
+            <td/><!-- Under the 2019 SI redefinition, 1 kg/mol (1000 g / N_A) differs slightly from 1000 u because the molar mass constant M_u is no longer exact. -->
+            <td>1.66053906717385 &mult; 10<sup>-21</sup></td>
             <td>g</td>
             <td/>
           </tr>
@@ -4351,7 +4353,7 @@
             <td/>
             <td>milliequivalent per 8-hour shift</td>
             <td/>
-            <td>2.0910196875 &mult; 10<sup>16</sup></td>
+            <td>2.09102109722222 &mult; 10<sup>16</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4360,7 +4362,7 @@
             <td>meq/kg/(8.h)</td>
             <td>milliequivalent per kilogram and 8-hour shift</td>
             <td>dose rate per patient body mass</td>
-            <td>20910196875000</td>
+            <td>2.09102109722222 &mult; 10<sup>13</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4369,7 +4371,7 @@
             <td>meq/kg/d</td>
             <td>milliequivalent per kilogram per day</td>
             <td>dose rate per patient body mass</td>
-            <td>6970065625000</td>
+            <td>6.97007032407407 &mult; 10<sup>12</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4378,7 +4380,7 @@
             <td>meq/kg/h</td>
             <td>milliequivalent per kilogram per hour</td>
             <td>dose rate per patient body mass</td>
-            <td>167281575000000</td>
+            <td>1.67281687777778 &mult; 10<sup>14</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4387,7 +4389,7 @@
             <td>meq/kg/min</td>
             <td>milliequivalent per kilogram and minute</td>
             <td>dose rate per patient body mass</td>
-            <td>1.00368945 &mult; 10<sup>16</sup></td>
+            <td>1.00369012666667 &mult; 10<sup>16</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4396,7 +4398,7 @@
             <td/>
             <td>milliequivalent per day</td>
             <td/>
-            <td>6.970065625 &mult; 10<sup>15</sup></td>
+            <td>6.97007032407407 &mult; 10<sup>15</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4405,7 +4407,7 @@
             <td/>
             <td>milliequivalent per hour</td>
             <td/>
-            <td>1.67281575 &mult; 10<sup>17</sup></td>
+            <td>1.67281687777778 &mult; 10<sup>17</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4441,7 +4443,7 @@
             <td/>
             <td>milliequivalent per minute</td>
             <td/>
-            <td>1.00368945 &mult; 10<sup>19</sup></td>
+            <td>1.00369012666667 &mult; 10<sup>19</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4756,7 +4758,7 @@
             <td/>
             <td>millimole per 8-hour shift</td>
             <td/>
-            <td>2.0910196875 &mult; 10<sup>16</sup></td>
+            <td>2.09102109722222 &mult; 10<sup>16</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4765,7 +4767,7 @@
             <td>mmol/kg/(8.h)</td>
             <td>millimole per kilogram and 8-hour shift</td>
             <td>molar dose rate per patient body mass</td>
-            <td>20910196875000</td>
+            <td>2.09102109722222 &mult; 10<sup>13</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4774,7 +4776,7 @@
             <td>mmol/kg/d</td>
             <td>millimole per kilogram and day</td>
             <td>molar dose rate per patient body mass</td>
-            <td>6970065625000</td>
+            <td>6.97007032407407 &mult; 10<sup>12</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4783,7 +4785,7 @@
             <td>mmol/kg/h</td>
             <td>millimole per kilogram and hour</td>
             <td>molar dose rate per patient body mass</td>
-            <td>167281575000000</td>
+            <td>1.67281687777778 &mult; 10<sup>14</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4792,7 +4794,7 @@
             <td>mmol/kg/min</td>
             <td>millimole per kilogram and minute</td>
             <td>molar dose rate per patient body mass</td>
-            <td>1.00368945 &mult; 10<sup>16</sup></td>
+            <td>1.00369012666667 &mult; 10<sup>16</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4801,7 +4803,7 @@
             <td/>
             <td>millimole per hour</td>
             <td/>
-            <td>1.67281575 &mult; 10<sup>17</sup></td>
+            <td>1.67281687777778 &mult; 10<sup>17</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4837,7 +4839,7 @@
             <td/>
             <td>millimole per minute</td>
             <td/>
-            <td>1.00368945 &mult; 10<sup>19</sup></td>
+            <td>1.00369012666667 &mult; 10<sup>19</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -5377,7 +5379,7 @@
             <td/>
             <td>micromole per day</td>
             <td/>
-            <td>6970065625000</td>
+            <td>6.97007032407407 &mult; 10<sup>12</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -5395,7 +5397,7 @@
             <td/>
             <td>micromole per minute</td>
             <td/>
-            <td>1.00368945 &mult; 10<sup>16</sup></td>
+            <td>1.00369012666667 &mult; 10<sup>16</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
