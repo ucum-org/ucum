@@ -26,6 +26,9 @@ The UCUM website is [https://ucum.org](https://ucum.org). Artifacts within this 
 
 We will continue to address outstanding issues and entertain requests for new units. We welcome your requests and feedback in the form of [New Issues](https://github.com/ucum-org/ucum/issues) or using the [Contact Form](https://ucum.org/contact) on our website.
 
-### Don't miss anything
+## Known issues
+* Discrepancy regarding leading solidus \(/\) and BNF [#452](https://github.com/ucum-org/ucum/issues/452)
+
+## Don't miss anything
 
 Receive notification of new UCUM releases and other important happenings by joining [our mailing list](https://ucum.org/list).
