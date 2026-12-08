@@ -474,7 +474,7 @@
       <name>unified atomic mass unit</name>
       <printSymbol>u</printSymbol>
       <property>mass</property>
-      <value Unit="g" UNIT="G" value="1.66053906660e-24">1.66053906660 &#215; 10<sup>-24</sup>
+      <value Unit="g" UNIT="G" value="1.66053906892e-24">1.66053906892 &#215; 10<sup>-24</sup>
       </value>
    </unit>
    <unit Code="eV" CODE="EV" isMetric="yes" class="iso1000">
@@ -531,7 +531,7 @@
          </i>
       </printSymbol>
       <property>electric permittivity</property>
-      <value Unit="F/m" UNIT="F/M" value="8.854187817e-12">8.854187817 &#215; 10<sup>-12</sup>
+      <value Unit="F/m" UNIT="F/M" value="8.8541878188e-12">8.8541878188 &#215; 10<sup>-12</sup>
       </value>
    </unit>
    <unit Code="[mu_0]" CODE="[MU_0]" isMetric="yes" class="const">
@@ -543,7 +543,8 @@
          </i>
       </printSymbol>
       <property>magnetic permeability</property>
-      <value Unit="4.[pi].10*-7.N/A2" UNIT="4.[PI].10*-7.N/A2" value="1">1</value>
+      <value Unit="N/A2" UNIT="N/A2" value="1.25663706127e-6">1.25663706127 &#215; 10<sup>-6</sup>
+      </value>
    </unit>
    <unit Code="[e]" CODE="[E]" isMetric="yes" class="const">
       <name>elementary charge</name>
@@ -563,7 +564,7 @@
          </i>
       </printSymbol>
       <property>mass</property>
-      <value Unit="kg" UNIT="kg" value="9.1093837139e-31">9.1093837139 &#215; 10<sup>-31</sup>
+      <value Unit="kg" UNIT="KG" value="9.1093837139e-31">9.1093837139 &#215; 10<sup>-31</sup>
       </value>
    </unit>
    <unit Code="[m_p]" CODE="[M_P]" isMetric="yes" class="const">
@@ -575,7 +576,7 @@
          </i>
       </printSymbol>
       <property>mass</property>
-      <value Unit="kg" UNIT="kg" value="1.67262192595e-27">1.67262192595 &#215; 10<sup>-27</sup>
+      <value Unit="kg" UNIT="KG" value="1.67262192595e-27">1.67262192595 &#215; 10<sup>-27</sup>
       </value>
    </unit>
    <unit Code="[G]" CODE="[GC]" isMetric="yes" class="const">
@@ -704,7 +705,7 @@
       <name>phot</name>
       <printSymbol>ph</printSymbol>
       <property>illuminance</property>
-      <value Unit="lx" UNIT="LX" value="1e-4">1 &#215; 10<sup>-4</sup>
+      <value Unit="lx" UNIT="LX" value="1e4">1 &#215; 10<sup>4</sup>
       </value>
    </unit>
    <unit Code="Ci" CODE="CI" isMetric="yes" class="cgs">
@@ -773,7 +774,7 @@
       <name>knot</name>
       <printSymbol>knot</printSymbol>
       <property>velocity</property>
-      <value Unit="[nmi_i]/h" UNIT="[NMI_I]/H" value="1">1</value>
+      <value Unit="[nmi_i]/h" UNIT="[NMI_I]/HR" value="1">1</value>
    </unit>
    <unit Code="[sin_i]" CODE="[SIN_I]" isMetric="no" class="intcust">
       <name>square inch</name>
@@ -989,7 +990,7 @@
    <unit Code="[kn_br]" CODE="[KN_BR]" isMetric="no" class="brit-length">
       <name>knot</name>
       <property>velocity</property>
-      <value Unit="[nmi_br]/h" UNIT="[NMI_BR]/H" value="1">1</value>
+      <value Unit="[nmi_br]/h" UNIT="[NMI_BR]/HR" value="1">1</value>
    </unit>
    <unit Code="[acr_br]" CODE="[ACR_BR]" isMetric="no" class="brit-length">
       <name>acre</name>
@@ -1489,7 +1490,7 @@
       <printSymbol>%</printSymbol>
       <property>slope</property>
       <value Unit="100tan(1 rad)" UNIT="100TAN(1 RAD)">
-         <function name="100tan" value="1" Unit="deg"/>
+         <function name="tanTimes100" value="1" Unit="rad"/>
       </value>
    </unit>
    <unit Code="[mesh_i]" CODE="[MESH_I]" isMetric="no" class="clinical">
@@ -1810,7 +1811,7 @@
    <unit Code="[BAU]" CODE="[BAU]" isMetric="no" isArbitrary="yes" class="chemical">
       <name>bioequivalent allergen unit</name>
       <printSymbol>BAU</printSymbol>
-      <property>amount of an allergen calibrated through in-vivo testing based on the ID50EAL method of (intradermal dilution for 50mm sum of erythema diameters</property>
+      <property>amount of an allergen calibrated through in-vivo testing based on the ID50EAL method of (intradermal dilution for 50mm sum of erythema diameters)</property>
       <value Unit="1" UNIT="1" value="1">1</value>
    </unit>
    <unit Code="[AU]" CODE="[AU]" isMetric="no" isArbitrary="yes" class="chemical">
@@ -1970,7 +1971,7 @@
       <name>mho</name>
       <printSymbol>mho</printSymbol>
       <property>electric conductance</property>
-      <value Unit="S" UNIT="S" value="1">1</value>
+      <value Unit="S" UNIT="SIE" value="1">1</value>
    </unit>
    <unit Code="[psi]" CODE="[PSI]" isMetric="no" class="misc">
       <name>pound per square inch</name>
