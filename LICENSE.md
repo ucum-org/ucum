@@ -1,6 +1,6 @@
 # UCUM Copyright Notice and License
 
-Version 1.2, November 2026
+Version 1.2, December 2026
 
 The Unified Code for Units of Measure (UCUM), also known as the “UCUM
 Specification,” is Copyright © Regenstrief Institute, Inc. All
