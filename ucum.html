@@ -12,7 +12,7 @@
       <p>Date: 2026-12-08</p>
       <p class="copyright">
          <tr>
-            <td valign="top">Copyright © Copyright © Regenstrief Institute, Inc. and the UCUM Organization. All rights reserved.</td>
+            <td valign="top">Copyright © Regenstrief Institute, Inc. and the UCUM Organization. All rights reserved.</td>
          </tr>
       </p>
       <hr title="Separator for header">
@@ -59,7 +59,7 @@
          from one system to the screen or printer of another system. The issue
          about displaying units in the common style defined by the 9th
          <em>Conférence Générale des Poids et Mesures</em>
-         (CGPM) in 1947 is not just the character set. Although the
+         (CGPM) in 1948 is not just the character set. Although the
          <em>Unicode</em> standard and its predecessor ISO/IEC&nbsp;10646 is
          the richest character set ever, it is still not enough to specify the
          presentation of units, because there are important typographical
@@ -238,11 +238,11 @@
          
          double quotes (‘<code>"</code>’),
          parentheses (‘<code>(</code>’ and ‘<code>)</code>’),
-         plus sign (‘<code>+</code>’'),
-         minus sign (‘<code>-</code>’'),
-         period (‘<code>.</code>’'),
-         solidus (‘<code>/</code>’'),
-         equal sign (‘<code>=</code>’'),
+         plus sign (‘<code>+</code>’),
+         minus sign (‘<code>-</code>’),
+         period (‘<code>.</code>’),
+         solidus (‘<code>/</code>’),
+         equal sign (‘<code>=</code>’),
          square brackets (‘<code>[</code>’ 
          and ‘<code>]</code>’), and
          curly braces (‘<code>{</code>’ and ‘<code>}</code>’),
@@ -294,7 +294,7 @@
          
       </p>
       <p class="comment">
-         White space is not recognized in a a unit term and should generally 
+         White space is not recognized in a unit term and should generally 
          not occur. UCUM implementations may flag whitespace as an error 
          rather than ignore it. Whitespace is not used as a separator of 
          otherwise ambiguous parts of a unit term.
@@ -429,7 +429,7 @@
       <p name="algebraic unit terms"><strong><a name="para-7"></a>§7 algebraic unit terms</strong>
          &nbsp;&nbsp;&nbsp;
          &nbsp;<strong><sup>&nbsp;■1</sup></strong> All units can be combined in an algebraic term using the
-         operators for multiplication (period ‘<code>.</code>‘) and
+         operators for multiplication (period ‘<code>.</code>’) and
          division (solidus ‘<code>/</code>’). &nbsp;<strong><sup>&nbsp;■2</sup></strong> The multiplication operator is mandatory it must not be
          omitted or replaced by a space. The multiplication operator is a
          strict binary operator that may occur only <em>between two</em> unit
@@ -491,7 +491,7 @@
          &nbsp;<strong><sup>&nbsp;■1</sup></strong> Simple units may be raised to a power. The exponent is an
          integer number and is written immediately behind the unit
          term. Negative exponents must be preceded by a minus sign
-         (‘<code>-</code>’ positive exponents may be preceded by an
+         (‘<code>-</code>’) positive exponents may be preceded by an
          optional plus sign (‘<code>+</code>’). &nbsp;<strong><sup>&nbsp;■2</sup></strong> If the simple unit raised to a power is a combination of a
          prefix and a unit atom, both are raised to the power, e.g. “1
          <code>cm3</code>” equals “10<sup>-6</sup><code>m3</code>” not “10<sup>-2</sup><code>m3</code>”. 
@@ -1061,9 +1061,9 @@
          &nbsp;&nbsp;&nbsp;
          &nbsp;<strong><sup>&nbsp;■1</sup></strong>
          Special units are marked in the definition tables for unit atoms by a
-         bullet (‘•’) in the column titled “value”
+         bullet (‘•’) in the column titled “definition value”
          and a special expression in the column titled
-         “definition”. The BNF for the special expression is &lt;<em>special-unit</em>&gt; ::= &lt;<em>function-symbol</em>&gt;“<code>(</code>”&lt;<em>floating-point-number</em>&gt;“<code> </code>”&lt;<em>term</em>&gt;“<code>)</code>” The function symbols are defined as
+         “definition unit”. The BNF for the special expression is &lt;<em>special-unit</em>&gt; ::= &lt;<em>function-symbol</em>&gt;“<code>(</code>”&lt;<em>floating-point-number</em>&gt;“<code> </code>”&lt;<em>term</em>&gt;“<code>)</code>” The function symbols are defined as
          needed.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
          Special expressions are <em>not</em> valid expressions in <em>The Unified Code for Units of Measure</em>,
@@ -1114,8 +1114,8 @@
          &nbsp;&nbsp;&nbsp;
          &nbsp;<strong><sup>&nbsp;■1</sup></strong>
          Arbitrary units are marked in the definition tables for unit atoms by a
-         bullet (‘•’) in the column titled “value”
-         and a bullet in the column titled “definition”.
+         bullet (‘•’) in the column titled “definition value”
+         and a bullet in the column titled “definition unit”.
          
       </p>
       <table border="0" cellpadding="0" cellspacing="0" height="0" width="100%" class="header">
@@ -1148,8 +1148,8 @@
          &nbsp;<strong><sup>&nbsp;■2</sup></strong> There are five columns titled “name,”
          “print,” “c/s,” “c/i,” and
          “value” The name is the full (official) name of the
-         unit. The official symbol used in print this is listed in the column
-         “print” “C/s,” and “c/i” list the
+         unit. The official symbol used in print is listed in the column
+         “print”. “C/s,” and “c/i” list the
          symbol in the case sensitive and the case insensitive variants
          respectively. “Value” is the scalar value by which the
          unit atom is multiplied if combined with the prefix.
@@ -1379,7 +1379,7 @@
          &nbsp;<strong><sup>&nbsp;■2</sup></strong> There are five columns titled “name,” “kind
          of quantity,” “print,” “c/s,” and
          “c/i.” The name is the full (official) name of the
-         unit. The official symbol used in print this is listed in the column
+         unit. The official symbol used in print is listed in the column
          “print” “C/s,” and “c/i” list the
          symbol in the case sensitive and the case insensitive variants
          respectively.
@@ -1686,9 +1686,10 @@
          for those units are given in <a href="#si">Table
             			4</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong> There are eight columns titled “name,”
-         “print,” “c/s,” “c/i,”
+         “kind of quantity,” “print,” “c/s,” “c/i,”
          “M,” “definition value,” and “definition unit.”
-         The name is the full (official) name of the unit. The symbol
+         The name is the full (official) name of the unit. The kind of quantity indicates the 
+         physical property measured. The symbol
          recommended for use in print is listed in the column
          “print.” “C/s,” and “c/i” list the
          symbol in the case sensitive and the case insensitive variants
@@ -2383,7 +2384,7 @@
       </table>
       <p class="comment">
          In the case sensitive variant the liter is defined both with an upper
-         case ‘<code>L</code>” and a lower case
+         case ‘<code>L</code>’ and a lower case
          ‘<code>l</code>’. NIST [63 FR 40338] declares the upper case
          ‘L’ as the preferred symbol for the U.S., while in many other
          countries the lower case ‘l’ is used. In fact the lower case
@@ -2506,7 +2507,7 @@
          are defined in <a href="#const">Table
             			6</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in <a class="termref" href="#para-30">§30</a>.2.
          &nbsp;<strong><sup>&nbsp;■3</sup></strong>
          Only the columns titled “c/s,” “c/i,”
          “M,” “definition value,” and “definition unit” are
@@ -2762,7 +2763,7 @@
          in <a href="#cgs">Table
             			7</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in <a class="termref" href="#para-30">§30</a>.2.
          &nbsp;<strong><sup>&nbsp;■3</sup></strong>
          Only the columns titled “c/s,” “c/i,”
          “M,” “definition value,” and “definition unit” are
@@ -3182,7 +3183,8 @@
          “international” customary units are defined in <a href="#intcust">Table
             			8</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in <a class="termref" href="#para-30">§30</a>.2.  With the exception that the column named
+         The meaning of the columns is declared in <a class="termref" href="#para-30">§30</a>.2.  
+         With the exception that the column named
          “print” is not available.
          &nbsp;<strong><sup>&nbsp;■3</sup></strong>
          Only the columns titled “c/s,” “c/i,”
@@ -3192,7 +3194,7 @@
          The special symbols for “square inch,” “cubic
          foot,” etc. are deprecated. The preferred expressions use the
          exponents 2 and 3 respectively as shown in the column
-         “definition”
+         “definition unit”.
          
       </p>
       <table xmlns:u="http://aurora.regenstrief.org/UCUM" class="standard" id="intcust" omit="printSymbol">
@@ -3514,7 +3516,7 @@
          U.S. Metric Law of 1866 and the definition of foot and yard that was
          valid from 1893 until 1959.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in <a class="termref" href="#para-34">§34</a>.2.
          <span class="small">
             [Barry N. Taylor, <em>Guide to the Use of the International System of
                Units (SI)</em> [NIST Special Publication 811], National Institute for
@@ -3762,7 +3764,7 @@
             			10</a> defines symbols for the older British Imperial lengths as of
          the British Weights and Measures Act of 1824.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in  <a class="termref" href="#para-34">§34</a>.2.
          
       </p>
       <table xmlns:u="http://aurora.regenstrief.org/UCUM" class="standard" id="brit-length" omit="printSymbol">
@@ -3952,7 +3954,7 @@
          defined in <a href="#us-volumes">Table
             			11</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in <a class="termref" href="#para-34">§34</a>.2.
          
       </p>
       <table xmlns:u="http://aurora.regenstrief.org/UCUM" class="standard" id="us-volumes" omit="printSymbol">
@@ -4258,7 +4260,7 @@
          1824 are defined in <a href="#brit-volumes">Table
             			12</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in  <a class="termref" href="#para-34">§34</a>.2.
          
       </p>
       <table xmlns:u="http://aurora.regenstrief.org/UCUM" class="standard" id="brit-volumes" omit="printSymbol">
@@ -4420,7 +4422,7 @@
          The avoirdupois system of mass units is defined in <a href="#avoirdupois">Table
             			13</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in  <a class="termref" href="#para-34">§34</a>.2.
          
       </p>
       <p class="comment">
@@ -4561,7 +4563,7 @@
          The troy system of mass units is defined in <a href="#troy">Table
             			14</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in  <a class="termref" href="#para-34">§34</a>.2.
          
       </p>
       <p class="comment">
@@ -4646,7 +4648,7 @@
          The apothecaries' system of mass units is defined in <a href="#apoth">Table
             			15</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in  <a class="termref" href="#para-34">§34</a>.2.
          
       </p>
       <table xmlns:u="http://aurora.regenstrief.org/UCUM" class="standard" id="apoth" omit="printSymbol">
@@ -4747,7 +4749,7 @@
          The units of length as used in typesetting are defined in <a href="#typeset">Table
             			16</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in <a class="termref" href="#para-34">§34</a>.2.
          
       </p>
       <table xmlns:u="http://aurora.regenstrief.org/UCUM" class="standard" id="typeset" omit="printSymbol">
@@ -4922,7 +4924,7 @@
          Older units of heat (energy) and temperature are defined in <a href="#heat">Table
             			17</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in <a class="termref" href="#para-30">§30</a>.2.
          &nbsp;<strong><sup>&nbsp;■3</sup></strong>
          Only the columns titled “c/s,” “c/i,”
          “M,” “definition value,” and “definition unit” are
@@ -5793,9 +5795,9 @@
          in <a href="#chemical">Table
             			19</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-43">§43</a>.
+         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
          &nbsp;<strong><sup>&nbsp;■3</sup></strong>
-         The function pair denoted “<code>ph(1 mol/l)</code>” is
+         The function pair denoted “<code>pH(1 mol/l)</code>” is
          defined as <em>f</em><sub>pH</sub>(<em>x</em>) = - lg <em>x</em> to
          convert from moles per liter to the pH value, and
          <em>f</em><sub>pH</sub><sup>-1</sup>(<em>x</em>) = 10<sup>-<em>x</em></sup>
@@ -6653,7 +6655,7 @@
          quantities of the same kind are defined in <a href="#levels">Table
             			20</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-43">§43</a>.
+         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
          &nbsp;<strong><sup>&nbsp;■3</sup></strong>
          The function pairs denoted “<code>ln</code>”
          “<code>lg</code>” and “<code>2lg</code>” are
@@ -6829,7 +6831,7 @@
          Not otherwise classified units are defined in <a href="#misc">Table
             			21</a>.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
+         The meaning of the columns is declared in <a class="termref" href="#para-30">§30</a>.2.
          &nbsp;<strong><sup>&nbsp;■3</sup></strong>
          Only the columns titled “c/s,” “c/i,”
          “M,” “definition value,” and “definition unit” are
@@ -7139,7 +7141,7 @@
          &nbsp;<strong><sup>&nbsp;■1</sup></strong>
          Units used in information technology are defined in table 22.
          &nbsp;<strong><sup>&nbsp;■2</sup></strong>
-         The meaning of the columns is declared in  <a class="termref" href="#para-43">§43</a>.
+         The meaning of the columns is declared in  <a class="termref" href="#para-30">§30</a>.2.
          &nbsp;<strong><sup>&nbsp;■3</sup></strong>
          The function pair denoted “<code>ld</code>” is defined as
          the dual logarithm with its respective inverse function
@@ -7154,7 +7156,7 @@
       </p>
       <p class="comment">
          The bit is defined twice. One definition with a subscript letter
-         ‘s‘ is defined as the logarithmus dualis of the number of
+         ‘s’ is defined as the logarithmus dualis of the number of
          distinct signals. However this unit can not practically be used to
          express more than 1000 bits. Especially when the bit is used to
          express transmission rate or memory capacities, floating point
@@ -7613,11 +7615,12 @@
             
          </p>
          <p>
-            The columns are: (1) the case sensitive unit term and variants; (2) a
-            plain text reading; (3) example use; (4) canonical form. The canonical
-            form, consisting of 3 columns: (4.1) the magnitude value of the unit term in
-            terms of the canonical unit; (4.2) a canonical unit term; (4.3) if
-            applicable a special conversion function code.
+            The columns are: (1) the case sensitive unit term and variants; (2) 
+            suggested alternatives; (3) a plain text reading; (4) example use; (5) 
+            canonical form. The canonical form, consisting of 3 columns: (5.1) the
+            magnitude value of the unit term in terms of the canonical unit; (5.2) 
+            a canonical unit term; (5.3) if applicable a special conversion 
+            function code.
             
          </p>
          <blockquote><b>NOTE: </b>
@@ -7643,7 +7646,7 @@
             nested parenthetical terms in divisions, etc.), even sometimes
             suggesting deprecated conventional habits (e.g., using annotations
             like "/g{HGB}" instead of just "/g".)  Hence, the second column
-            "alternative suggestions" lists equivalent unit terms that are either
+            "suggested alternatives" lists equivalent unit terms that are either
             more straightforward or more appropriate or both.
             
          </p>
@@ -7892,7 +7895,7 @@
                <tr>
                   <td>10*3/mm3</td>
                   <td>/nL</td>
-                  <td>thousand cubic millimeter</td>
+                  <td>thousand per cubic millimeter</td>
                   <td>white blood cell count</td>
                   <td>1000000000000</td>
                   <td>m-3</td>
@@ -8018,7 +8021,7 @@
                <tr>
                   <td>cm[H2O].s/L</td>
                   <td>cm[H2O]/(L/s)</td>
-                  <td>centimeter H20 per ( liter per second ) (centimeter H20 second per liter)</td>
+                  <td>centimeter H2O per ( liter per second ) (centimeter H2O second per liter)</td>
                   <td>mean pulmonary resistance</td>
                   <td>98066500</td>
                   <td>m-4.g.s-1</td>
@@ -8027,7 +8030,7 @@
                <tr>
                   <td>cm[H2O]/(s.m)</td>
                   <td>cm[H2O]/s/m</td>
-                  <td>centimeter H20 per second and meter</td>
+                  <td>centimeter H2O per second and meter</td>
                   <td>pulmonary pressure time product</td>
                   <td>98066.5</td>
                   <td>m-2.g.s-3</td>
@@ -8208,7 +8211,7 @@
                   <td>g/m2</td>
                   <td></td>
                   <td>gram per square meter</td>
-                  <td>mass does per body surface area</td>
+                  <td>mass dose per body surface area</td>
                   <td>1</td>
                   <td>m-2.g</td>
                   <td></td>
@@ -8882,7 +8885,7 @@
                <tr>
                   <td>mL/cm[H2O]</td>
                   <td></td>
-                  <td>milliliter per centimeters H20</td>
+                  <td>milliliter per centimeter H2O</td>
                   <td>dynamic lung compliance</td>
                   <td>1.01971621297793 × 10<sup>-11</sup></td>
                   <td>m4.g-1.s2</td>
@@ -8963,7 +8966,7 @@
                <tr>
                   <td>mm/h</td>
                   <td></td>
-                  <td>millimeter hour</td>
+                  <td>millimeter per hour</td>
                   <td></td>
                   <td>2.77777777777778 × 10<sup>-7</sup></td>
                   <td>m.s-1</td>
