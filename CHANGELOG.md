@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 Updates prior to v2.2 were ported from a legacy system and may not be formatted correctly.
 
-## Version 2.3 (November 2026)
+## Version 2.3 (December 2026)
 
 - Added Shore hardness scales #164
 - Added debye unit #396
@@ -17,8 +17,11 @@ Updates prior to v2.2 were ported from a legacy system and may not be formatted 
 - Removed year range from copyright text
 - Addressed table heading discrepancies as reported in #267
 - Added explicit note about definitional order #293
+- Updated SI derived values in Example Unit Terms table #453
+- Updated arbitrary unit values in Example Unit Terms table #453
 - Added disclaimer regarding the value of constants
 - Updated GitHub issue templates #200
+- Miscellaneous typographical error fixes
 - Miscellaneous text formatting changes
 
 ## Version 2.2 (June 2024)
