@@ -62,7 +62,7 @@
     <version>2.3</version>
     <revision>N/A</revision>
     <date>2026-12-08</date>
-    <copyright>Copyright &copy; Regenstrief Institute, Inc. and the UCUM Organization. All rights reserved.</copyright>
+    <copyright>Regenstrief Institute, Inc. and the UCUM Organization. All rights reserved.</copyright>
   </header>
   
   <body>
@@ -99,7 +99,7 @@
         from one system to the screen or printer of another system. The issue
         about displaying units in the common style defined by the 9th
         <emph>Conf&eacute;rence G&eacute;n&eacute;rale des Poids et Mesures</emph>
-        (CGPM) in 1947 is not just the character set. Although the
+        (CGPM) in 1948 is not just the character set. Although the
         <emph>Unicode</emph> standard and its predecessor ISO/IEC&nbsp;10646 is
         the richest character set ever, it is still not enough to specify the
         presentation of units, because there are important typographical
@@ -292,11 +292,11 @@
             
             double quotes (&lquo;<code>"</code>&rquo;),
             parentheses (&lquo;<code>(</code>&rquo; and &lquo;<code>)</code>&rquo;),
-            plus sign (&lquo;<code>+</code>&rquo;'),
-            minus sign (&lquo;<code>-</code>&rquo;'),
-            period (&lquo;<code>.</code>&rquo;'),
-            solidus (&lquo;<code>/</code>&rquo;'),
-            equal sign (&lquo;<code>=</code>&rquo;'),
+            plus sign (&lquo;<code>+</code>&rquo;),
+            minus sign (&lquo;<code>-</code>&rquo;),
+            period (&lquo;<code>.</code>&rquo;),
+            solidus (&lquo;<code>/</code>&rquo;),
+            equal sign (&lquo;<code>=</code>&rquo;),
             square brackets (&lquo;<code>[</code>&rquo; 
             and &lquo;<code>]</code>&rquo;), and
             curly braces (&lquo;<code>{</code>&rquo; and &lquo;<code>}</code>&rquo;),
@@ -351,7 +351,7 @@
             mixing of case does not matter.
           </p>
           <p>
-            White space is not recognized in a a unit term and should generally 
+            White space is not recognized in a unit term and should generally 
             not occur. UCUM implementations may flag whitespace as an error 
             rather than ignore it. Whitespace is not used as a separator of 
             otherwise ambiguous parts of a unit term.
@@ -509,7 +509,7 @@
         <p name="algebraic unit terms">
           
           <verse> All units can be combined in an algebraic term using the
-            operators for multiplication (period &lquo;<code>.</code>&lquo;) and
+            operators for multiplication (period &lquo;<code>.</code>&rquo;) and
             division (solidus &lquo;<code>/</code>&rquo;). </verse>
           
           <verse> The multiplication operator is mandatory it must not be
@@ -584,7 +584,7 @@
           <verse> Simple units may be raised to a power. The exponent is an
             integer number and is written immediately behind the unit
             term. Negative exponents must be preceded by a minus sign
-            (&lquo;<code>-</code>&rquo; positive exponents may be preceded by an
+            (&lquo;<code>-</code>&rquo;) positive exponents may be preceded by an
             optional plus sign (&lquo;<code>+</code>&rquo;). </verse>
           
           <verse> If the simple unit raised to a power is a combination of a
@@ -1129,9 +1129,9 @@
         <p name="definition of special units">
           <verse>
             Special units are marked in the definition tables for unit atoms by a
-            bullet (&lquo;&bullet;&rquo;) in the column titled &ldquo;value&rdquo;
+            bullet (&lquo;&bullet;&rquo;) in the column titled &ldquo;definition value&rdquo;
             and a special expression in the column titled
-            &ldquo;definition&rdquo;. The BNF for the special expression is <sym
+            &ldquo;definition unit&rdquo;. The BNF for the special expression is <sym
               name="special-unit"/> ::= <sym name="function-symbol"/> <lit
               value="("/> <sym name="floating-point-number"/> <lit value=" "/> <sym
               name="term"/> <lit value=")"/> The function symbols are defined as
@@ -1184,8 +1184,8 @@
         <p name="definition of arbitrary units">
           <verse>
             Arbitrary units are marked in the definition tables for unit atoms by a
-            bullet (&lquo;&bullet;&rquo;) in the column titled &ldquo;value&rdquo;
-            and a bullet in the column titled &ldquo;definition&rdquo;.
+            bullet (&lquo;&bullet;&rquo;) in the column titled &ldquo;definition value&rdquo;
+            and a bullet in the column titled &ldquo;definition unit&rdquo;.
           </verse>
         </p>
       </div2>
@@ -1205,8 +1205,8 @@
           <verse> There are five columns titled &ldquo;name,&rdquo;
             &ldquo;print,&rdquo; &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo; and
             &ldquo;value&rdquo; The name is the full (official) name of the
-            unit. The official symbol used in print this is listed in the column
-            &ldquo;print&rdquo; &ldquo;C/s,&rdquo; and &ldquo;c/i&rdquo; list the
+            unit. The official symbol used in print is listed in the column
+            &ldquo;print&rdquo;. &ldquo;C/s,&rdquo; and &ldquo;c/i&rdquo; list the
             symbol in the case sensitive and the case insensitive variants
             respectively. &ldquo;Value&rdquo; is the scalar value by which the
             unit atom is multiplied if combined with the prefix.
@@ -1283,7 +1283,7 @@
           <verse> There are five columns titled &ldquo;name,&rdquo; &ldquo;kind
             of quantity,&rdquo; &ldquo;print,&rdquo; &ldquo;c/s,&rdquo; and
             &ldquo;c/i.&rdquo; The name is the full (official) name of the
-            unit. The official symbol used in print this is listed in the column
+            unit. The official symbol used in print is listed in the column
             &ldquo;print&rdquo; &ldquo;C/s,&rdquo; and &ldquo;c/i&rdquo; list the
             symbol in the case sensitive and the case insensitive variants
             respectively.
@@ -1445,9 +1445,10 @@
           </verse>
           
           <verse> There are eight columns titled &ldquo;name,&rdquo;
-            &ldquo;print,&rdquo; &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
+            &ldquo;kind of quantity,&rdquo; &ldquo;print,&rdquo; &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
             &ldquo;M,&rdquo; &ldquo;definition value,&rdquo; and &ldquo;definition unit.&rdquo;
-            The name is the full (official) name of the unit. The symbol
+            The name is the full (official) name of the unit. The kind of quantity indicates the 
+            physical property measured. The symbol
             recommended for use in print is listed in the column
             &ldquo;print.&rdquo; &ldquo;C/s,&rdquo; and &ldquo;c/i&rdquo; list the
             symbol in the case sensitive and the case insensitive variants
@@ -1565,7 +1566,7 @@
         <comment>
           <p>
             In the case sensitive variant the liter is defined both with an upper
-            case &lquo;<code>L</code>&rdquo; and a lower case
+            case &lquo;<code>L</code>&rquo; and a lower case
             &lquo;<code>l</code>&rquo;. NIST [63 FR 40338] declares the upper case
             &lquo;L&rquo; as the preferred symbol for the U.S., while in many other
             countries the lower case &lquo;l&rquo; is used. In fact the lower case
@@ -1684,7 +1685,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
@@ -1750,7 +1751,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
@@ -1926,8 +1927,8 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in <pref ref="para-si"
-                                                            verse="2"/>.  With the exception that the column named
+            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.  
+            With the exception that the column named
             &ldquo;print&rdquo; is not available.
           </verse>
           
@@ -1941,7 +1942,7 @@
             The special symbols for &ldquo;square inch,&rdquo; &ldquo;cubic
             foot,&rdquo; etc. are deprecated. The preferred expressions use the
             exponents 2 and 3 respectively as shown in the column
-            &ldquo;definition&rdquo;
+            &ldquo;definition unit&rdquo;.
           </verse>
         </p>
         <u:units id="intcust" omit="printSymbol">
@@ -2027,7 +2028,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in <pref ref="para-custint" verse="2"/>.
           </verse>
           
           <smallref>
@@ -2077,7 +2078,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in  <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         
@@ -2125,7 +2126,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         <u:units id="us-volumes" omit="printSymbol">
@@ -2192,7 +2193,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in  <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         
@@ -2245,7 +2246,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in  <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         <comment>
@@ -2278,7 +2279,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in  <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         <comment>
@@ -2320,7 +2321,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in  <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         <u:units id="apoth" omit="printSymbol">
@@ -2358,7 +2359,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         
@@ -2407,7 +2408,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
@@ -2692,11 +2693,11 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-heat"/>.
+            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
-            The function pair denoted &ldquo;<code>ph(1 mol/l)</code>&rdquo; is
+            The function pair denoted &ldquo;<code>pH(1 mol/l)</code>&rdquo; is
             defined as <v>f</v><sub>pH</sub>(<v>x</v>) = - lg <v>x</v> to
             convert from moles per liter to the pH value, and
             <v>f</v><sub>pH</sub><sup>-1</sup>(<v>x</v>) = 10<sup>-<v>x</v></sup>
@@ -3040,7 +3041,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-heat"/>.
+            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
@@ -3098,7 +3099,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
@@ -3177,7 +3178,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-heat"/>.
+            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
@@ -3195,7 +3196,7 @@
           </p>
           <p>
             The bit is defined twice. One definition with a subscript letter
-            &lquo;s&lquo; is defined as the logarithmus dualis of the number of
+            &lquo;s&rquo; is defined as the logarithmus dualis of the number of
             distinct signals. However this unit can not practically be used to
             express more than 1000 bits. Especially when the bit is used to
             express transmission rate or memory capacities, floating point
@@ -3360,11 +3361,12 @@
         with many corrections and some modifications.
       </p>
       <p>
-        The columns are: (1) the case sensitive unit term and variants; (2) a
-        plain text reading; (3) example use; (4) canonical form. The canonical
-        form, consisting of 3 columns: (4.1) the magnitude value of the unit term in
-        terms of the canonical unit; (4.2) a canonical unit term; (4.3) if
-        applicable a special conversion function code.
+        The columns are: (1) the case sensitive unit term and variants; (2) 
+        suggested alternatives; (3) a plain text reading; (4) example use; (5) 
+        canonical form. The canonical form, consisting of 3 columns: (5.1) the
+        magnitude value of the unit term in terms of the canonical unit; (5.2) 
+        a canonical unit term; (5.3) if applicable a special conversion 
+        function code.
       </p>
       <note>
         <p>
@@ -3391,7 +3393,7 @@
         nested parenthetical terms in divisions, etc.), even sometimes
         suggesting deprecated conventional habits (e.g., using annotations
         like "/g{HGB}" instead of just "/g".)  Hence, the second column
-        "alternative suggestions" lists equivalent unit terms that are either
+        "suggested alternatives" lists equivalent unit terms that are either
         more straightforward or more appropriate or both.
       </p>
       <!-- FIXME: this table could get out of date as things change, should be generated -->
@@ -3644,7 +3646,7 @@
           <tr>
             <td>10*3/mm3</td>
             <td>/nL</td>
-            <td>thousand cubic millimeter</td>
+            <td>thousand per cubic millimeter</td>
             <td>white blood cell count</td>
             <td>1000000000000</td>
             <td>m-3</td>
@@ -3770,7 +3772,7 @@
           <tr>
             <td>cm[H2O].s/L</td>
             <td>cm[H2O]/(L/s)</td>
-            <td>centimeter H20 per ( liter per second ) (centimeter H20 second per liter)</td>
+            <td>centimeter H2O per ( liter per second ) (centimeter H2O second per liter)</td>
             <td>mean pulmonary resistance</td>
             <td>98066500</td>
             <td>m-4.g.s-1</td>
@@ -3779,7 +3781,7 @@
           <tr>
             <td>cm[H2O]/(s.m)</td>
             <td>cm[H2O]/s/m</td>
-            <td>centimeter H20 per second and meter</td>
+            <td>centimeter H2O per second and meter</td>
             <td>pulmonary pressure time product</td>
             <td>98066.5</td>
             <td>m-2.g.s-3</td>
@@ -3969,7 +3971,7 @@
             <td>g/m2</td>
             <td/>
             <td>gram per square meter</td>
-            <td>mass does per body surface area</td>
+            <td>mass dose per body surface area</td>
             <td>1</td>
             <td>m-2.g</td>
             <td/>
@@ -4643,7 +4645,7 @@
           <tr>
             <td>mL/cm[H2O]</td>
             <td/>
-            <td>milliliter per centimeters H20</td>
+            <td>milliliter per centimeter H2O</td>
             <td>dynamic lung compliance</td>
             <td>1.01971621297793 &mult; 10<sup>-11</sup></td>
             <td>m4.g-1.s2</td>
@@ -4724,7 +4726,7 @@
           <tr>
             <td>mm/h</td>
             <td/>
-            <td>millimeter hour</td>
+            <td>millimeter per hour</td>
             <td/>
             <td>2.77777777777778 &mult; 10<sup>-7</sup></td>
             <td>m.s-1</td>
