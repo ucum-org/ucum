@@ -61,17 +61,7 @@
     <title>The Unified Code for Units of Measure</title>
     <version>2.3</version>
     <revision>N/A</revision>
-    <date>2026-11-12</date>
-    <authlist>
-      <author>
-        <name>Gunther Schadow</name>
-        <affiliation>Pragmatic Data LLC</affiliation>
-      </author>
-      <author>
-        <name>Clement J. McDonald</name>
-        <affiliation>National Library of Medicine, Lister Hill</affiliation>
-      </author>
-    </authlist>
+    <date>2026-12-08</date>
     <copyright>Copyright &copy; Regenstrief Institute, Inc. and the UCUM Organization. All rights reserved.</copyright>
   </header>
   
