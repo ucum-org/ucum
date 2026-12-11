@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- COPYRIGHT 1998-2024, REGENSTRIEF INSTITUTE, INC. AND THE UCUM ORGANIZATION ALL RIGHTS RESERVED.
+<!-- COPYRIGHT REGENSTRIEF INSTITUTE, INC. AND THE UCUM ORGANIZATION ALL RIGHTS RESERVED.
      
      Use and redistribution of this data is permitted without charge
      as long as you make no changes to it. DO NOT CHANGE THIS FILE if 
@@ -17,7 +17,6 @@
 <!ENTITY rho     "&#x3c1;">
 <!ENTITY epsilon "&#x3b5;">
 <!ENTITY kappa  "&#x3ba;">
-<!ENTITY rho    "&#x3c1;">
 <!ENTITY tau    "&#x3c4;">
 <!ENTITY iotatonos "&#x3af;">
 <!ENTITY omikron "&#x3bf;">
@@ -51,6 +50,7 @@
 <!ENTITY element "&#x2208;">
 <!ENTITY cap    "&#x2229;">
 <!ENTITY cup    "&#x222A;">
+<!ENTITY copy   "&#xA9;">
 <!ENTITY emptyset "{}"> <!-- &#x2205; -->
 
 <!ENTITY UCUM  "<i>Unified Code for Units of Measure</i>"> 
@@ -59,22 +59,10 @@
 <spec xmlns:u="http://aurora.regenstrief.org/UCUM">
   <header>
     <title>The Unified Code for Units of Measure</title>
-    <version>2.2</version>
+    <version>2.3</version>
     <revision>N/A</revision>
-    <date>2024-06-17</date>
-    <authlist>
-      <author>
-        <name>Gunther Schadow</name>
-        <affiliation>Pragmatic Data LLC</affiliation>
-        <email href="gschadow@pragmaticdata.com"/>
-      </author>
-      <author>
-        <name>Clement J. McDonald</name>
-        <affiliation>National Library of Medicine, Lister Hill</affiliation>
-        <email href="cmcdonald@regenstrief.org"/>
-      </author>
-    </authlist>
-    <copyright>1998-2024, Regenstrief Institute, Inc. and the UCUM Organization. All rights reserved.</copyright>
+    <date>2026-12-08</date>
+    <copyright>Regenstrief Institute, Inc. and the UCUM Organization. All rights reserved.</copyright>
   </header>
   
   <body>
@@ -111,7 +99,7 @@
         from one system to the screen or printer of another system. The issue
         about displaying units in the common style defined by the 9th
         <emph>Conf&eacute;rence G&eacute;n&eacute;rale des Poids et Mesures</emph>
-        (CGPM) in 1947 is not just the character set. Although the
+        (CGPM) in 1948 is not just the character set. Although the
         <emph>Unicode</emph> standard and its predecessor ISO/IEC&nbsp;10646 is
         the richest character set ever, it is still not enough to specify the
         presentation of units, because there are important typographical
@@ -131,7 +119,7 @@
         and interpretation of the meaning of units from one computer system to
         another. In this respect, ISO&nbsp;2955 and ANSI X3.50 are not
         obsolete because there is no other standard that would fill in for
-        inter-systems communication of units. However, ISO&nbsp;2599 and ANSI
+        inter-systems communication of units. However, ISO&nbsp;2955 and ANSI
         X3.50 currently have severe defects:
       </p>
       <list role="ordered">
@@ -304,11 +292,11 @@
             
             double quotes (&lquo;<code>"</code>&rquo;),
             parentheses (&lquo;<code>(</code>&rquo; and &lquo;<code>)</code>&rquo;),
-            plus sign (&lquo;<code>+</code>&rquo;'),
-            minus sign (&lquo;<code>-</code>&rquo;'),
-            period (&lquo;<code>.</code>&rquo;'),
-            solidus (&lquo;<code>/</code>&rquo;'),
-            equal sign (&lquo;<code>=</code>&rquo;'),
+            plus sign (&lquo;<code>+</code>&rquo;),
+            minus sign (&lquo;<code>-</code>&rquo;),
+            period (&lquo;<code>.</code>&rquo;),
+            solidus (&lquo;<code>/</code>&rquo;),
+            equal sign (&lquo;<code>=</code>&rquo;),
             square brackets (&lquo;<code>[</code>&rquo; 
             and &lquo;<code>]</code>&rquo;), and
             curly braces (&lquo;<code>{</code>&rquo; and &lquo;<code>}</code>&rquo;),
@@ -363,7 +351,7 @@
             mixing of case does not matter.
           </p>
           <p>
-            White space is not recognized in a a unit term and should generally 
+            White space is not recognized in a unit term and should generally 
             not occur. UCUM implementations may flag whitespace as an error 
             rather than ignore it. Whitespace is not used as a separator of 
             otherwise ambiguous parts of a unit term.
@@ -521,7 +509,7 @@
         <p name="algebraic unit terms">
           
           <verse> All units can be combined in an algebraic term using the
-            operators for multiplication (period &lquo;<code>.</code>&lquo;) and
+            operators for multiplication (period &lquo;<code>.</code>&rquo;) and
             division (solidus &lquo;<code>/</code>&rquo;). </verse>
           
           <verse> The multiplication operator is mandatory it must not be
@@ -596,7 +584,7 @@
           <verse> Simple units may be raised to a power. The exponent is an
             integer number and is written immediately behind the unit
             term. Negative exponents must be preceded by a minus sign
-            (&lquo;<code>-</code>&rquo; positive exponents may be preceded by an
+            (&lquo;<code>-</code>&rquo;) positive exponents may be preceded by an
             optional plus sign (&lquo;<code>+</code>&rquo;). </verse>
           
           <verse> If the simple unit raised to a power is a combination of a
@@ -690,7 +678,7 @@
           </caption>
         </exhibit>
         <figure id="ucum-state-automaton">
-          <pixmap source="https://raw.githubusercontent.com/ucum-org/ucum/main/assets/images/ucum-state-automaton.gif"/>
+          <pixmap source="assets/images/ucum-state-automaton.gif"/>
           <caption>Pushdown-state automaton describing the syntax.</caption>
         </figure>
       </div2>
@@ -1141,9 +1129,9 @@
         <p name="definition of special units">
           <verse>
             Special units are marked in the definition tables for unit atoms by a
-            bullet (&lquo;&bullet;&rquo;) in the column titled &ldquo;value&rdquo;
+            bullet (&lquo;&bullet;&rquo;) in the column titled &ldquo;definition value&rdquo;
             and a special expression in the column titled
-            &ldquo;definition&rdquo;. The BNF for the special expression is <sym
+            &ldquo;definition unit&rdquo;. The BNF for the special expression is <sym
               name="special-unit"/> ::= <sym name="function-symbol"/> <lit
               value="("/> <sym name="floating-point-number"/> <lit value=" "/> <sym
               name="term"/> <lit value=")"/> The function symbols are defined as
@@ -1196,8 +1184,8 @@
         <p name="definition of arbitrary units">
           <verse>
             Arbitrary units are marked in the definition tables for unit atoms by a
-            bullet (&lquo;&bullet;&rquo;) in the column titled &ldquo;value&rdquo;
-            and a bullet in the column titled &ldquo;definition&rdquo;.
+            bullet (&lquo;&bullet;&rquo;) in the column titled &ldquo;definition value&rdquo;
+            and a bullet in the column titled &ldquo;definition unit&rdquo;.
           </verse>
         </p>
       </div2>
@@ -1217,8 +1205,8 @@
           <verse> There are five columns titled &ldquo;name,&rdquo;
             &ldquo;print,&rdquo; &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo; and
             &ldquo;value&rdquo; The name is the full (official) name of the
-            unit. The official symbol used in print this is listed in the column
-            &ldquo;print&rdquo; &ldquo;C/s,&rdquo; and &ldquo;c/i&rdquo; list the
+            unit. The official symbol used in print is listed in the column
+            &ldquo;print&rdquo;. &ldquo;C/s,&rdquo; and &ldquo;c/i&rdquo; list the
             symbol in the case sensitive and the case insensitive variants
             respectively. &ldquo;Value&rdquo; is the scalar value by which the
             unit atom is multiplied if combined with the prefix.
@@ -1228,6 +1216,12 @@
             Only the columns titled &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo; and
             &ldquo;value,&rdquo; are normative. Full name and print symbol are
             defined by the CGPM and are out of scope of &TUCUM;.
+          </verse>
+
+          <verse>
+            The order in which unit definitions appear within the tables or 
+            artifact files is not normative and carries no semantic or 
+            definitional precedence.
           </verse>
         </p>
         <comment>
@@ -1289,7 +1283,7 @@
           <verse> There are five columns titled &ldquo;name,&rdquo; &ldquo;kind
             of quantity,&rdquo; &ldquo;print,&rdquo; &ldquo;c/s,&rdquo; and
             &ldquo;c/i.&rdquo; The name is the full (official) name of the
-            unit. The official symbol used in print this is listed in the column
+            unit. The official symbol used in print is listed in the column
             &ldquo;print&rdquo; &ldquo;C/s,&rdquo; and &ldquo;c/i&rdquo; list the
             symbol in the case sensitive and the case insensitive variants
             respectively.
@@ -1334,10 +1328,11 @@
             semantics whatsoever.  The base unit kilogram is one of the oddities
             of the SI: if the gram would have been chosen as a base units the CGPM
             could have saved the rather annoying exception of the prefixing rules
-            with the kilogram. At times where we have to multiply the wavelength
-            of excited krypton-86 atoms by 1650763.73 to yield one meter, it seems
-            trivial to divide the prototype of the kilogram by thousand to yield a
-            base unit gram.
+            with the kilogram. Even historically, when the meter was defined by
+            1650763.73 wavelengths of excited krypton-86 radiation and the
+            kilogram by a physical prototype (prior to the constant-based 2019 SI
+            redefinition), it seemed trivial to divide the kilogram by a thousand
+            to yield a base unit gram.
           </p>
           <p>
             The rationale for removing the mole from the base is that the mole is
@@ -1382,7 +1377,7 @@
           
           <verse> There are seven columns titled &ldquo;name,&rdquo;
             &ldquo;print,&rdquo; &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
-            &ldquo;M,&rdquo; &ldquo;value,&rdquo; and &ldquo;definition.&rdquo;
+            &ldquo;M,&rdquo; &ldquo;definition value,&rdquo; and &ldquo;definition unit.&rdquo;
             The name is the full (official) name of the unit. The symbol
             recommended for use in print is listed in the column
             &ldquo;print.&rdquo; &ldquo;C/s,&rdquo; and &ldquo;c/i&rdquo; list the
@@ -1396,7 +1391,7 @@
           
           <verse>
             Only the columns titled &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
-            &ldquo;M,&rdquo; &ldquo;value,&rdquo; and &ldquo;definition&rdquo; are
+            &ldquo;M,&rdquo; &ldquo;definition value,&rdquo; and &ldquo;definition unit&rdquo; are
             normative. Full name and print symbol are out of scope of &TUCUM;.
           </verse>
           
@@ -1449,10 +1444,11 @@
             for those units are given in <tabref ref="si"/>.
           </verse>
           
-          <verse> There are seven columns titled &ldquo;name,&rdquo;
-            &ldquo;print,&rdquo; &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
-            &ldquo;M,&rdquo; &ldquo;value,&rdquo; and &ldquo;definition.&rdquo;
-            The name is the full (official) name of the unit. The symbol
+          <verse> There are eight columns titled &ldquo;name,&rdquo;
+            &ldquo;kind of quantity,&rdquo; &ldquo;print,&rdquo; &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
+            &ldquo;M,&rdquo; &ldquo;definition value,&rdquo; and &ldquo;definition unit.&rdquo;
+            The name is the full (official) name of the unit. The kind of quantity indicates the 
+            physical property measured. The symbol
             recommended for use in print is listed in the column
             &ldquo;print.&rdquo; &ldquo;C/s,&rdquo; and &ldquo;c/i&rdquo; list the
             symbol in the case sensitive and the case insensitive variants
@@ -1466,7 +1462,7 @@
           
           <verse>
             Only the columns titled &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
-            &ldquo;M,&rdquo; &ldquo;value,&rdquo; and &ldquo;definition&rdquo; are
+            &ldquo;M,&rdquo; &ldquo;definition value,&rdquo; and &ldquo;definition unit&rdquo; are
             normative. Full name and print symbol are defined by the CGPM and are
             out of scope of &TUCUM;.
           </verse>
@@ -1532,7 +1528,7 @@
           
           <verse>
             Only the columns titled &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
-            &ldquo;M,&rdquo; &ldquo;value,&rdquo; and &ldquo;definition&rdquo; are
+            &ldquo;M,&rdquo; &ldquo;definition value,&rdquo; and &ldquo;definition unit&rdquo; are
             normative. Full name and print symbol are defined by ISO&nbsp;1000 and are
             out of scope of &TUCUM;.
           </verse>
@@ -1562,15 +1558,15 @@
           <u:unit id="200162" Code="mo" CODE="MO" isMetric="no"><name>month</name><printSymbol>mo</printSymbol><property>time</property><value Unit="mo_j" UNIT="MO_J" value="1">1</value></u:unit>
           <u:unit id="200170" Code="t" CODE="TNE" isMetric="yes"><name>tonne</name><printSymbol>t</printSymbol><property>mass</property><value Unit="kg" UNIT="KG" value="1e3">1 &mult; 10<sup>3</sup></value></u:unit>
           <u:unit id="200180" Code="bar" CODE="BAR" isMetric="yes"><name>bar</name><printSymbol>bar</printSymbol><property>pressure</property><value Unit="Pa" UNIT="PAL" value="1e5">1 &mult; 10<sup>5</sup></value></u:unit>
-          <u:unit id="200210" Code="u" CODE="AMU" isMetric="yes"><name>unified atomic mass unit</name><printSymbol>u</printSymbol><property>mass</property><value Unit="g" UNIT="G" value="1.66053906660e-24">1.66053906660 &mult; 10<sup>-24</sup></value></u:unit>
+          <u:unit id="200210" Code="u" CODE="AMU" isMetric="yes"><name>unified atomic mass unit</name><printSymbol>u</printSymbol><property>mass</property><value Unit="g" UNIT="G" value="1.66053906892e-24">1.66053906892 &mult; 10<sup>-24</sup></value></u:unit>          
           <u:unit id="200200" Code="eV" CODE="EV" isMetric="yes"><name>electronvolt</name><printSymbol>eV</printSymbol><property>energy</property><value Unit="[e].V" UNIT="[E].V" value="1">1</value></u:unit>
-          <u:unit id="200220" Code="AU" CODE="ASU" isMetric="no"><name>astronomic unit</name><printSymbol>AU</printSymbol><property>length</property><value Unit="Mm" UNIT="MAM" value="149597.870691">149597.870691</value></u:unit>
+          <u:unit id="200220" Code="AU" CODE="ASU" isMetric="no"><name>astronomic unit</name><printSymbol>AU</printSymbol><property>length</property><value Unit="m" UNIT="M" value="149597870700">149597870700</value></u:unit>
           <u:unit id="200230" Code="pc" CODE="PRS" isMetric="yes"><name>parsec</name><printSymbol>pc</printSymbol><property>length</property><value Unit="m" UNIT="M" value="3.085678e16">3.085678 &mult; 10<sup>16</sup></value></u:unit>
         </u:units>
         <comment>
           <p>
             In the case sensitive variant the liter is defined both with an upper
-            case &lquo;<code>L</code>&rdquo; and a lower case
+            case &lquo;<code>L</code>&rquo; and a lower case
             &lquo;<code>l</code>&rquo;. NIST [63 FR 40338] declares the upper case
             &lquo;L&rquo; as the preferred symbol for the U.S., while in many other
             countries the lower case &lquo;l&rquo; is used. In fact the lower case
@@ -1619,7 +1615,7 @@
             second based on a standardized historical tropical year (see below)
             which was later (13th CGPM 1967-1968) replaced by frequency
             measurement. Thus the second came to be the base unit of time and the
-            day is now 864000&nbsp;s exactly with the <emph>Universal Coordinated
+            day is now 86400&nbsp;s exactly with the <emph>Universal Coordinated
               Time</emph> (UTC) adding leap seconds every now and then.
           </p>
           <p>
@@ -1689,15 +1685,22 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
             Only the columns titled &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
-            &ldquo;M,&rdquo; &ldquo;value,&rdquo; and &ldquo;definition&rdquo; are
+            &ldquo;M,&rdquo; &ldquo;definition value,&rdquo; and &ldquo;definition unit&rdquo; are
             normative. Full name and print symbol are defined by ISO&nbsp;1000 and are
             out of scope of &TUCUM;.
           </verse>
+
+          <verse>
+            Numerical values assigned to constants are informative, provided for convenience and 
+            utility in conversions, and reflect values accurate to current knowledge and 
+            authoritative resources at the time of publication.
+          </verse>
+
         </p>
         
         <u:units id="const">
@@ -1705,11 +1708,11 @@
           <u:unit id="300010" Code="[c]" CODE="[C]" isMetric="yes"><name>velocity of light</name><printSymbol><i>c</i></printSymbol><property>velocity</property><value Unit="m/s" UNIT="M/S" value="299792458">299792458</value></u:unit>
           <u:unit id="300020" Code="[h]" CODE="[H]" isMetric="yes"><name>Planck constant</name><printSymbol><i>h</i></printSymbol><property>action</property><value Unit="J.s" UNIT="J.S" value="6.62607015e-34">6.62607015 &mult; 10<sup>-34</sup></value></u:unit>
           <u:unit id="300021" Code="[k]" CODE="[K]" isMetric="yes"><name>Boltzmann constant</name><printSymbol><i>k</i></printSymbol><property>(unclassified)</property><value Unit="J/K" UNIT="J/K" value="1.380649e-23">1.380649 &mult; 10<sup>-23</sup></value></u:unit>
-          <u:unit id="300022" Code="[eps_0]" CODE="[EPS_0]" isMetric="yes"><name>permittivity of vacuum</name><printSymbol><i>&epsilon;<sub><r>0</r></sub></i></printSymbol><property>electric permittivity</property><value Unit="F/m" UNIT="F/M" value="8.854187817e-12">8.854187817 &mult; 10<sup>-12</sup></value></u:unit>
-          <u:unit id="300023" Code="[mu_0]" CODE="[MU_0]" isMetric="yes"><name>permeability of vacuum</name><printSymbol><i>&mu;<sub><r>0</r></sub></i></printSymbol><property>magnetic permeability</property><value Unit="4.[pi].10*-7.N/A2" UNIT="4.[PI].10*-7.N/A2" value="1">1</value></u:unit>
+          <u:unit id="300022" Code="[eps_0]" CODE="[EPS_0]" isMetric="yes"><name>permittivity of vacuum</name><printSymbol><i>&epsilon;<sub><r>0</r></sub></i></printSymbol><property>electric permittivity</property><value Unit="F/m" UNIT="F/M" value="8.8541878188e-12">8.8541878188 &mult; 10<sup>-12</sup></value></u:unit>
+          <u:unit id="300023" Code="[mu_0]" CODE="[MU_0]" isMetric="yes"><name>permeability of vacuum</name><printSymbol><i>&mu;<sub><r>0</r></sub></i></printSymbol><property>magnetic permeability</property><value Unit="N/A2" UNIT="N/A2" value="1.25663706127e-6">1.25663706127 &mult; 10<sup>-6</sup></value></u:unit>
           <u:unit id="200190" Code="[e]" CODE="[E]" isMetric="yes"><name>elementary charge</name><printSymbol><i>e</i></printSymbol><property>electric charge</property><value Unit="C" UNIT="C" value="1.602176634e-19">1.602176634 &mult; 10<sup>-19</sup></value></u:unit>
-          <u:unit id="300022" Code="[m_e]" CODE="[M_E]" isMetric="yes"><name>electron mass</name><printSymbol><i>m<sub><r>e</r></sub></i></printSymbol><property>mass</property><value Unit="kg" UNIT="kg" value="9.1093837139e-31">9.1093837139 &mult; 10<sup>-31</sup></value></u:unit>
-          <u:unit id="300023" Code="[m_p]" CODE="[M_P]" isMetric="yes"><name>proton mass</name><printSymbol><i>m<sub><r>p</r></sub></i></printSymbol><property>mass</property><value Unit="kg" UNIT="kg" value="1.67262192595e-27">1.67262192595 &mult; 10<sup>-27</sup></value></u:unit>
+          <u:unit id="300024" Code="[m_e]" CODE="[M_E]" isMetric="yes"><name>electron mass</name><printSymbol><i>m<sub><r>e</r></sub></i></printSymbol><property>mass</property><value Unit="kg" UNIT="KG" value="9.1093837139e-31">9.1093837139 &mult; 10<sup>-31</sup></value></u:unit>
+          <u:unit id="300025" Code="[m_p]" CODE="[M_P]" isMetric="yes"><name>proton mass</name><printSymbol><i>m<sub><r>p</r></sub></i></printSymbol><property>mass</property><value Unit="kg" UNIT="KG" value="1.67262192595e-27">1.67262192595 &mult; 10<sup>-27</sup></value></u:unit>
           <u:unit id="300029" Code="[G]" CODE="[GC]" isMetric="yes"><name>Newtonian constant of gravitation</name><printSymbol><i>G</i></printSymbol><property>(unclassified)</property><value Unit="m3.kg-1.s-2" UNIT="M3.KG-1.S-2" value="6.67430e-11">6.67430 &mult; 10<sup>-11</sup></value></u:unit>
           <u:unit id="300030" Code="[g]" CODE="[G]" isMetric="yes"><name>standard acceleration of free fall</name><printSymbol><i>g<sub>n</sub></i></printSymbol><property>acceleration</property><value Unit="m/s2" UNIT="M/S2" value="980665e-5">9.80665</value></u:unit>
           <u:unit id="600410" Code="atm" CODE="ATM" isMetric="no"><name>standard atmosphere</name><printSymbol>atm</printSymbol><property>pressure</property><value Unit="Pa" UNIT="PAL" value="101325">101325</value></u:unit>
@@ -1721,22 +1724,23 @@
           <p>
             This list is not complete. It does not list all constants but only
             those that are fundamental and from which many other constants can be
-            derived. The source of this table is <emph>The NIST Reference on
-              Constants, Units, and Uncertainty</emph> Version 2.1, 21 May 1998. NIST
-            Physics
-            Laboratory. <code>http://physics.nist.gov/cuu/Constants/index.html</code>
+            derived. The values in this table follow the 2019 redefinition of the
+            SI (BIPM <emph>SI Brochure</emph>, 9th edition) and the CODATA 2022
+            recommended values as published by <emph>The NIST Reference on
+              Constants, Units, and Uncertainty</emph>, NIST Physical Measurement
+            Laboratory. <code>https://physics.nist.gov/cuu/Constants/index.html</code>
           </p>
           <p>
             In the base system of &TUCUM;, the general gas constant <v>R</v> is
             identical to the Boltzmann constant <v>k</v>. In the SI both are related
             through <v>R</v> = <v>k</v> &mult; <v>N</v><sub>A</sub>, where
             <v>N</v><sub>A</sub> = 6.02214076 &mult; 10<sup>23</sup>&nbsp;/mol is
-            the Avogadro constant. Because &TUCUM; defines the mole to be the
-            dimensionless Avogadro number (number of particles in 1&nbsp;g of
-            <sup>12</sup>C itself, there is no difference anymore if the Boltzmann
+            the exact Avogadro constant. Because &TUCUM; defines the mole to be the
+            dimensionless Avogadro number (6.02214076 &mult; 10<sup>23</sup>
+            elementary entities), there is no difference anymore if the Boltzmann
             constant is given as <v>k</v> = 1.380649 &mult;
-            10<sup>23</sup>&nbsp;J/K or <v>R</v> =
-            8.314511&nbsp;J&nbsp;mol<sup>-1</sup>&nbsp;K<sup>-1</sup>.
+            10<sup>-23</sup>&nbsp;J/K or <v>R</v> =
+            8.31446261815324&nbsp;J&nbsp;mol<sup>-1</sup>&nbsp;K<sup>-1</sup>.
           </p>
         </comment>
         
@@ -1747,12 +1751,12 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
             Only the columns titled &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
-            &ldquo;M,&rdquo; &ldquo;value,&rdquo; and &ldquo;definition&rdquo; are
+            &ldquo;M,&rdquo; &ldquo;definition value,&rdquo; and &ldquo;definition unit&rdquo; are
             normative. Full name and print symbol are out of scope of &TUCUM;.
           </verse>
         </p>
@@ -1772,7 +1776,7 @@
           <u:unit id="400090" Code="Gb" CODE="GB" isMetric="yes"><name>Gilbert</name><printSymbol>Gb</printSymbol><property>magnetic tension</property><value Unit="Oe.cm" UNIT="OE.CM" value="1">1</value></u:unit>
           <u:unit id="400100" Code="sb" CODE="SB" isMetric="yes"><name>stilb</name><printSymbol>sb</printSymbol><property>lum. intensity density</property><value Unit="cd/cm2" UNIT="CD/CM2" value="1">1</value></u:unit>
           <u:unit id="400110" Code="Lmb" CODE="LMB" isMetric="yes"><name>Lambert</name><printSymbol>L</printSymbol><property>brightness</property><value Unit="cd/cm2/[pi]" UNIT="CD/CM2/[PI]" value="1">1</value></u:unit>
-          <u:unit id="400120" Code="ph" CODE="PHT" isMetric="yes"><name>phot</name><printSymbol>ph</printSymbol><property>illuminance</property><value Unit="lx" UNIT="LX" value="1e-4">1 &mult; 10<sup>-4</sup></value></u:unit>
+          <u:unit id="400120" Code="ph" CODE="PHT" isMetric="yes"><name>phot</name><printSymbol>ph</printSymbol><property>illuminance</property><value Unit="lx" UNIT="LX" value="1e4">1 &mult; 10<sup>4</sup></value></u:unit>
           <u:unit id="400130" Code="Ci" CODE="CI" isMetric="yes"><name>Curie</name><printSymbol>Ci</printSymbol><property>radioactivity</property><value Unit="Bq" UNIT="BQ" value="37e9">3.7 &mult; 10<sup>10</sup></value></u:unit>
           <u:unit id="400140" Code="R" CODE="ROE" isMetric="yes"><name>Roentgen</name><printSymbol>R</printSymbol><property>ion dose</property><value Unit="C/kg" UNIT="C/KG" value="2.58e-4">2.58 &mult; 10<sup>-4</sup></value></u:unit>
           <u:unit id="400160" Code="RAD" CODE="[RAD]" isMetric="yes"><name>radiation absorbed dose</name><printSymbol>RAD</printSymbol><property>energy dose</property><value Unit="erg/g" UNIT="ERG/G" value="100">100</value></u:unit>
@@ -1923,14 +1927,14 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in <pref ref="para-si"
-                                                            verse="2"/>.  With the exception that the column named
+            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.  
+            With the exception that the column named
             &ldquo;print&rdquo; is not available.
           </verse>
           
           <verse>
             Only the columns titled &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
-            &ldquo;M,&rdquo; &ldquo;value,&rdquo; and &ldquo;definition&rdquo; are
+            &ldquo;M,&rdquo; &ldquo;definition value,&rdquo; and &ldquo;definition unit&rdquo; are
             normative. The full name is out of scope of &TUCUM;.
           </verse>
           
@@ -1938,7 +1942,7 @@
             The special symbols for &ldquo;square inch,&rdquo; &ldquo;cubic
             foot,&rdquo; etc. are deprecated. The preferred expressions use the
             exponents 2 and 3 respectively as shown in the column
-            &ldquo;definition&rdquo;
+            &ldquo;definition unit&rdquo;.
           </verse>
         </p>
         <u:units id="intcust" omit="printSymbol">
@@ -1949,7 +1953,7 @@
           <u:unit id="500050" Code="[mi_i]" CODE="[MI_I]" isMetric="no"><name>mile</name><printSymbol>mi</printSymbol><property>length</property><value Unit="[ft_i]" UNIT="[FT_I]" value="5280">5280</value></u:unit>
           <u:unit id="500070" Code="[fth_i]" CODE="[FTH_I]" isMetric="no"><name>fathom</name><printSymbol>fth</printSymbol><property>depth of water</property><value Unit="[ft_i]" UNIT="[FT_I]" value="6">6</value></u:unit>
           <u:unit id="500080" Code="[nmi_i]" CODE="[NMI_I]" isMetric="no"><name>nautical mile</name><printSymbol>n.mi</printSymbol><property>length</property><value Unit="m" UNIT="M" value="1852">1852</value></u:unit>
-          <u:unit id="500090" Code="[kn_i]" CODE="[KN_I]" isMetric="no"><name>knot</name><printSymbol>knot</printSymbol><property>velocity</property><value Unit="[nmi_i]/h" UNIT="[NMI_I]/H" value="1">1</value></u:unit>
+          <u:unit id="500090" Code="[kn_i]" CODE="[KN_I]" isMetric="no"><name>knot</name><printSymbol>knot</printSymbol><property>velocity</property><value Unit="[nmi_i]/h" UNIT="[NMI_I]/HR" value="1">1</value></u:unit>
           <u:unit id="500100" Code="[sin_i]" CODE="[SIN_I]" isMetric="no"><name>square inch</name><property>area</property><value Unit="[in_i]2" UNIT="[IN_I]2" value="1">1</value></u:unit>
           <u:unit id="500110" Code="[sft_i]" CODE="[SFT_I]" isMetric="no"><name>square foot</name><property>area</property><value Unit="[ft_i]2" UNIT="[FT_I]2" value="1">1</value></u:unit>
           <u:unit id="500120" Code="[syd_i]" CODE="[SYD_I]" isMetric="no"><name>square yard</name><property>area</property><value Unit="[yd_i]2" UNIT="[YD_I]2" value="1">1</value></u:unit>
@@ -1961,6 +1965,8 @@
           <u:unit id="500060" Code="[mil_i]" CODE="[MIL_I]" isMetric="no"><name>mil</name><printSymbol>mil</printSymbol><property>length</property><value Unit="[in_i]" UNIT="[IN_I]" value="1e-3">1 &mult; 10<sup>-3</sup></value></u:unit>
           <u:unit id="500160" Code="[cml_i]" CODE="[CML_I]" isMetric="no"><name>circular mil</name><printSymbol>circ.mil</printSymbol><property>area</property><value Unit="[pi]/4.[mil_i]2" UNIT="[PI]/4.[MIL_I]2" value="1">1</value></u:unit>
           <u:unit id="500020" Code="[hd_i]" CODE="[HD_I]" isMetric="no"><name>hand</name><printSymbol>hd</printSymbol><property>height of horses</property><value Unit="[in_i]" UNIT="[IN_I]" value="4">4</value></u:unit>
+          <u:unit id="500712" Code="[acr_ft]" CODE="[ACR_FT]" isMetric="no"><name>acre-foot</name><printSymbol>ac&nbsp;ft</printSymbol><property>fluid volume</property><value Unit="[acr_us].[ft_us]" UNIT="[ACR_US].[FT_US]" value="1">1</value></u:unit>        
+          <u:unit id="500121" Code="[acr_i]" CODE="[ACR_I]" isMetric="no"><name>acre</name><property>area</property><value Unit="[ft_i]2" UNIT="[FT_I]2" value="43560">43560</value></u:unit>
         </u:units>
         <comment>
           <p>
@@ -2022,7 +2028,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in <pref ref="para-custint"/>.
+            The meaning of the columns is declared in <pref ref="para-custint" verse="2"/>.
           </verse>
           
           <smallref>
@@ -2072,7 +2078,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-custint"/>.
+            The meaning of the columns is declared in  <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         
@@ -2088,7 +2094,7 @@
           <u:unit id="500410" Code="[yd_br]" CODE="[YD_BR]" isMetric="no"><name>yard</name><property>length</property><value Unit="[ft_br]" UNIT="[FT_BR]" value="3">3</value></u:unit>
           <u:unit id="500420" Code="[mi_br]" CODE="[MI_BR]" isMetric="no"><name>mile</name><property>length</property><value Unit="[ft_br]" UNIT="[FT_BR]" value="5280">5280</value></u:unit>
           <u:unit id="500430" Code="[nmi_br]" CODE="[NMI_BR]" isMetric="no"><name>nautical mile</name><property>length</property><value Unit="[ft_br]" UNIT="[FT_BR]" value="6080">6080</value></u:unit>
-          <u:unit id="500440" Code="[kn_br]" CODE="[KN_BR]" isMetric="no"><name>knot</name><property>velocity</property><value Unit="[nmi_br]/h" UNIT="[NMI_BR]/H" value="1">1</value></u:unit>
+          <u:unit id="500440" Code="[kn_br]" CODE="[KN_BR]" isMetric="no"><name>knot</name><property>velocity</property><value Unit="[nmi_br]/h" UNIT="[NMI_BR]/HR" value="1">1</value></u:unit>
           <u:unit id="500450" Code="[acr_br]" CODE="[ACR_BR]" isMetric="no"><name>acre</name><property>area</property><value Unit="[yd_br]2" UNIT="[YD_BR]2" value="4840">4840</value></u:unit>
         </u:units>
         <comment>
@@ -2120,7 +2126,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in <pref ref="para-custint"/>.
+            The meaning of the columns is declared in <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         <u:units id="us-volumes" omit="printSymbol">
@@ -2187,7 +2193,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-custint"/>.
+            The meaning of the columns is declared in  <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         
@@ -2240,7 +2246,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-custint"/>.
+            The meaning of the columns is declared in  <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         <comment>
@@ -2273,7 +2279,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-custint"/>.
+            The meaning of the columns is declared in  <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         <comment>
@@ -2315,7 +2321,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-custint"/>.
+            The meaning of the columns is declared in  <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         <u:units id="apoth" omit="printSymbol">
@@ -2353,7 +2359,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in <pref ref="para-custint"/>.
+            The meaning of the columns is declared in <pref ref="para-custint" verse="2"/>.
           </verse>
         </p>
         
@@ -2402,12 +2408,12 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
             Only the columns titled &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
-            &ldquo;M,&rdquo; &ldquo;value,&rdquo; and &ldquo;definition&rdquo; are
+            &ldquo;M,&rdquo; &ldquo;definition value,&rdquo; and &ldquo;definition unit&rdquo; are
             normative. Full name and print symbol are either not standardized or
             standardized by other bodies and are out of scope of &TUCUM;.
           </verse>
@@ -2529,7 +2535,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-custint"/>.
+            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
@@ -2569,7 +2575,7 @@
           <u:unit id="600569" Code="[wood'U]" CODE="[WOOD'U]" isMetric="no"><name>Wood unit</name><printSymbol>Wood U.</printSymbol><property>fluid resistance</property><value Unit="mm[Hg].min/L" UNIT="MM[HG].MIN/L" value="1">1</value></u:unit>
           <u:unit id="600270" Code="[diop]" CODE="[DIOP]" isMetric="no"><name>diopter</name><printSymbol>dpt</printSymbol><property>refraction of a lens</property><value Unit="/m" UNIT="/M" value="1">1</value></u:unit>
           <u:unit id="600271" Code="[p'diop]" CODE="[P'DIOP]" isMetric="no"><name>prism diopter</name><printSymbol>PD</printSymbol><property>refraction of a prism</property><value Unit="100tan(1 rad)" UNIT="100TAN(1 RAD)"><function name="tanTimes100" value="1" Unit="rad"/></value></u:unit>
-          <u:unit id="600272" Code="%[slope]" CODE="%[SLOPE]" isMetric="no"><name>percent of slope</name><printSymbol>%</printSymbol><property>slope</property><value Unit="100tan(1 rad)" UNIT="100TAN(1 RAD)"><function name="100tan" value="1" Unit="deg"/></value></u:unit>
+          <u:unit id="600272" Code="%[slope]" CODE="%[SLOPE]" isMetric="no"><name>percent of slope</name><printSymbol>%</printSymbol><property>slope</property><value Unit="100tan(1 rad)" UNIT="100TAN(1 RAD)"><function name="tanTimes100" value="1" Unit="rad"/></value></u:unit>
           <u:unit id="500011" Code="[mesh_i]" CODE="[MESH_I]" isMetric="no"><name>mesh</name><property>lineic number</property><value Unit="/[in_i]" UNIT="/[IN_I]" value="1">1</value></u:unit>
           <u:unit id="600275" Code="[Ch]" CODE="[CH]" isMetric="no"><name>Charri&egrave;re</name><name>french</name><printSymbol>Ch</printSymbol><property>gauge of catheters</property><value Unit="mm/3" UNIT="MM/3" value="1">1</value></u:unit>
           <u:unit id="600260" Code="[drp]" CODE="[DRP]" isMetric="no"><name>drop</name><printSymbol>drp</printSymbol><property>volume</property><value Unit="ml/20" UNIT="ML/20" value="1">1</value></u:unit>
@@ -2587,6 +2593,7 @@
           <u:unit id="600547" Code="[kp_C]" CODE="[KP_C]" isMetric="no" isArbitrary="yes"><name>homeopathic potency of centesimal korsakovian series</name><printSymbol>C</printSymbol><property>homeopathic potency (Korsakov)</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
           <u:unit id="600548" Code="[kp_M]" CODE="[KP_M]" isMetric="no" isArbitrary="yes"><name>homeopathic potency of millesimal korsakovian series</name><printSymbol>M</printSymbol><property>homeopathic potency (Korsakov)</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
           <u:unit id="600549" Code="[kp_Q]" CODE="[KP_Q]" isMetric="no" isArbitrary="yes"><name>homeopathic potency of quintamillesimal korsakovian series</name><printSymbol>Q</printSymbol><property>homeopathic potency (Korsakov)</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
+          <u:unit id="600550" Code="[UA]" CODE="[UA]" isMetric="yes" isArbitrary="yes"><name>allergen unit</name><printSymbol>UA</printSymbol><property>arbitrary</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
         </u:units>
         
         <comment>
@@ -2686,11 +2693,11 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-heat"/>.
+            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
-            The function pair denoted &ldquo;<code>ph(1 mol/l)</code>&rdquo; is
+            The function pair denoted &ldquo;<code>pH(1 mol/l)</code>&rdquo; is
             defined as <v>f</v><sub>pH</sub>(<v>x</v>) = - lg <v>x</v> to
             convert from moles per liter to the pH value, and
             <v>f</v><sub>pH</sub><sup>-1</sup>(<v>x</v>) = 10<sup>-<v>x</v></sup>
@@ -2732,7 +2739,7 @@
           <u:unit id="600704" Code="[FFU]" CODE="[FFU]" isMetric="no" isArbitrary="yes"><name>focus forming units</name><printSymbol>FFU</printSymbol><property>amount of an infectious agent</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
           <u:unit id="600705" Code="[CFU]" CODE="[CFU]" isMetric="no" isArbitrary="yes"><name>colony forming units</name><printSymbol>CFU</printSymbol><property>amount of a proliferating organism</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
           <u:unit id="600709" Code="[IR]" CODE="[IR]" isMetric="no" isArbitrary="yes"><name>index of reactivity</name><printSymbol>IR</printSymbol><property>amount of an allergen calibrated through in-vivo testing using the Stallergenes&reg; method</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
-          <u:unit id="600710" Code="[BAU]" CODE="[BAU]" isMetric="no" isArbitrary="yes"><name>bioequivalent allergen unit</name><printSymbol>BAU</printSymbol><property>amount of an allergen calibrated through in-vivo testing based on the ID50EAL method of (intradermal dilution for 50mm sum of erythema diameters</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
+          <u:unit id="600710" Code="[BAU]" CODE="[BAU]" isMetric="no" isArbitrary="yes"><name>bioequivalent allergen unit</name><printSymbol>BAU</printSymbol><property>amount of an allergen calibrated through in-vivo testing based on the ID50EAL method of (intradermal dilution for 50mm sum of erythema diameters)</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
           <u:unit id="600711" Code="[AU]" CODE="[AU]" isMetric="no" isArbitrary="yes"><name>allergen unit</name><printSymbol>AU</printSymbol><property>procedure defined amount of an allergen using some reference standard</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
           <u:unit id="600712" Code="[Amb'a'1'U]" CODE="[AMB'A'1'U]" isMetric="no" isArbitrary="yes"><name>allergen unit for Ambrosia artemisiifolia</name><printSymbol>Amb a 1 U</printSymbol><property>procedure defined amount of the major allergen of ragweed</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
           <u:unit id="600715" Code="[PNU]" CODE="[PNU]" isMetric="no" isArbitrary="yes"><name>protein nitrogen unit</name><printSymbol>PNU</printSymbol><property>procedure defined amount of a protein substance</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
@@ -2741,6 +2748,7 @@
           <u:unit id="600718" Code="[FEU]" CODE="[FEU]" isMetric="no" isArbitrary="yes"><name>fibrinogen equivalent unit</name><printSymbol/><property>amount of fibrinogen broken down into the measured d-dimers</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
           <u:unit id="600720" Code="[ELU]" CODE="[ELU]" isMetric="no" isArbitrary="yes"><name>ELISA unit</name><printSymbol/><property>arbitrary ELISA unit</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
           <u:unit id="600721" Code="[EU]" CODE="[EU]" isMetric="no" isArbitrary="yes"><name>Ehrlich unit</name><printSymbol/><property>Ehrlich unit</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
+          <u:unit id="600722" Code="D" CODE="DEB" isMetric="yes"><name>debye</name><printSymbol>D</printSymbol><property>electric dipole moment</property><value Unit="C.m" UNIT="C.M" value="3.33564e-30">3.33564 &mult; 10<sup>-30</sup></value></u:unit>
         </u:units>
         
         <comment>
@@ -3033,7 +3041,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-heat"/>.
+            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
@@ -3091,12 +3099,12 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
+            The meaning of the columns is declared in <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
             Only the columns titled &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo;
-            &ldquo;M,&rdquo; &ldquo;value,&rdquo; and &ldquo;definition&rdquo; are
+            &ldquo;M,&rdquo; &ldquo;definition value,&rdquo; and &ldquo;definition unit&rdquo; are
             normative. Full name and print symbol are either not standardized or
             standardized by other bodies and are out of scope of &TUCUM;.
           </verse>
@@ -3112,7 +3120,7 @@
           <u:unit id="600390" Code="Ao" CODE="AO" isMetric="no"><name>&Aring;ngstr&ouml;m</name><printSymbol>&Aring;</printSymbol><property>length</property><value Unit="nm" UNIT="NM" value="0.1">0.1</value></u:unit>
           <u:unit id="600400" Code="b" CODE="BRN" isMetric="no"><name>barn</name><printSymbol>b</printSymbol><property>action area</property><value Unit="fm2" UNIT="FM2" value="100">100</value></u:unit>
           <u:unit id="600412" Code="att" CODE="ATT" isMetric="no"><name>technical atmosphere</name><printSymbol>at</printSymbol><property>pressure</property><value Unit="kgf/cm2" UNIT="KGF/CM2" value="1">1</value></u:unit>
-          <u:unit id="600411" Code="mho" CODE="MHO" isMetric="yes"><name>mho</name><printSymbol>mho</printSymbol><property>electric conductance</property><value Unit="S" UNIT="S" value="1">1</value></u:unit>
+          <u:unit id="600411" Code="mho" CODE="MHO" isMetric="yes"><name>mho</name><printSymbol>mho</printSymbol><property>electric conductance</property><value Unit="S" UNIT="SIE" value="1">1</value></u:unit>
           <u:unit id="600413" Code="[psi]" CODE="[PSI]" isMetric="no"><name>pound per square inch</name><printSymbol>psi</printSymbol><property>pressure</property><value Unit="[lbf_av]/[in_i]2" UNIT="[LBF_AV]/[IN_I]2" value="1">1</value></u:unit>
           <u:unit id="600010" Code="circ" CODE="CIRC" isMetric="no"><name>circle</name><printSymbol>circ</printSymbol><property>plane angle</property><value Unit="[pi].rad" UNIT="[PI].RAD" value="2">2</value></u:unit>
           <u:unit id="600020" Code="sph" CODE="SPH" isMetric="no"><name>sphere</name><printSymbol>sph</printSymbol><property>solid angle</property><value Unit="[pi].sr" UNIT="[PI].SR" value="4">4</value></u:unit>
@@ -3122,6 +3130,10 @@
           <u:unit id="600523" Code="[m/s2/Hz^(1/2)]" CODE="[M/S2/HZ^(1/2)]" isMetric="no"><name>meter per square seconds per square root of hertz</name><printSymbol></printSymbol><property>amplitude spectral density</property><value Unit="sqrt(1 m2/s4/Hz)" UNIT="SQRT(1 M2/S4/HZ)"><function name="sqrt" value="1" Unit="m2/s4/Hz"/></value></u:unit>
           <u:unit id="600524" Code="[NTU]" CODE="[NTU]" isMetric="no"><name>Nephelometric Turbidity Unit</name><printSymbol></printSymbol><property>turbidity</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
           <u:unit id="600525" Code="[FNU]" CODE="[FNU]" isMetric="no"><name>Formazin Nephelometric Unit</name><printSymbol></printSymbol><property>turbidity</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
+          <u:unit id="600730" Code="[Shore_A_scale]" CODE="[SHORE_A_SCALE]" isMetric="no" isArbitrary="yes"><name>Shore A hardness scale</name><printSymbol>Shore A</printSymbol><property>hardness</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
+          <u:unit id="600731" Code="[Shore_D_scale]" CODE="[SHORE_D_SCALE]" isMetric="no" isArbitrary="yes"><name>Shore D hardness scale</name><printSymbol>Shore D</printSymbol><property>hardness</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
+          <u:unit id="600732" Code="[Shore_OO_scale]" CODE="[SHORE_OO_SCALE]" isMetric="no" isArbitrary="yes"><name>Shore OO hardness scale</name><printSymbol>Shore OO</printSymbol><property>hardness</property><value Unit="1" UNIT="1" value="1">1</value></u:unit>
+          <u:unit id="600733" Code="[Torr]" CODE="[TORR]" isMetric="yes"><name>Torr</name><printSymbol>Torr</printSymbol><property>pressure</property><value Unit="atm/760" UNIT="ATM/760" value="1">1</value></u:unit>
         </u:units>
         
         <comment>
@@ -3166,7 +3178,7 @@
           </verse>
           
           <verse>
-            The meaning of the columns is declared in  <pref ref="para-heat"/>.
+            The meaning of the columns is declared in  <pref ref="para-si" verse="2"/>.
           </verse>
           
           <verse>
@@ -3184,7 +3196,7 @@
           </p>
           <p>
             The bit is defined twice. One definition with a subscript letter
-            &lquo;s&lquo; is defined as the logarithmus dualis of the number of
+            &lquo;s&rquo; is defined as the logarithmus dualis of the number of
             distinct signals. However this unit can not practically be used to
             express more than 1000 bits. Especially when the bit is used to
             express transmission rate or memory capacities, floating point
@@ -3213,9 +3225,15 @@
           </verse>
           
           <verse> 
-            The meaning of the columns is declared in <pref ref="para-pfx" verse="2"/>.
+            There are five columns titled &ldquo;name,&rdquo; &ldquo;print,&rdquo; 
+            &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo; and &ldquo;value.&rdquo; The name 
+            is the full (official) name of the prefix. The symbol recommended for 
+            use in print is listed in the column &ldquo;print.&rdquo; Columns 
+            &ldquo;c/s,&rdquo; and &ldquo;c/i&rdquo; list the symbol in the case 
+            sensitive and the case insensitive variants respectively. The value 
+            is the value by which the prefix-less unit atom would be multiplied to 
+            arrive at the value of the prefixed unit.
           </verse>
-          
           <verse>
             Only the columns titled &ldquo;c/s,&rdquo; &ldquo;c/i,&rdquo; and
             &ldquo;value,&rdquo; are normative. Full name and print symbol are out
@@ -3343,11 +3361,12 @@
         with many corrections and some modifications.
       </p>
       <p>
-        The columns are: (1) the case sensitive unit term and variants; (2) a
-        plain text reading; (3) example use; (4) canonical form. The canonical
-        form, consisting of 3 columns: (4.1) the magnitude value of the unit term in
-        terms of the canonical unit; (4.2) a canonical unit term; (4.3) if
-        applicable a special conversion function code.
+        The columns are: (1) the case sensitive unit term and variants; (2) 
+        suggested alternatives; (3) a plain text reading; (4) example use; (5) 
+        canonical form. The canonical form, consisting of 3 columns: (5.1) the
+        magnitude value of the unit term in terms of the canonical unit; (5.2) 
+        a canonical unit term; (5.3) if applicable a special conversion 
+        function code.
       </p>
       <note>
         <p>
@@ -3355,6 +3374,11 @@
           more than multiplication with a factor. Implementers should consult
           the UCUM specification or the reference implementation for details on
           how to apply these conversion functions.
+        </p>
+        <p>
+          Unit terms containing arbitrary units have no canonical form in terms of
+          base units and are marked with a bullet (&lquo;&bullet;&rquo;) in the
+          canonical form columns (see <pref ref="para-arbitrary"/>).
         </p>
       </note>
       <p>
@@ -3369,7 +3393,7 @@
         nested parenthetical terms in divisions, etc.), even sometimes
         suggesting deprecated conventional habits (e.g., using annotations
         like "/g{HGB}" instead of just "/g".)  Hence, the second column
-        "alternative suggestions" lists equivalent unit terms that are either
+        "suggested alternatives" lists equivalent unit terms that are either
         more straightforward or more appropriate or both.
       </p>
       <!-- FIXME: this table could get out of date as things change, should be generated -->
@@ -3399,8 +3423,8 @@
             <td></td>
             <td>per arbitrary unit</td>
             <td></td>
-            <td>1</td>
-            <td>1</td>
+            <td>&bullet;</td>
+            <td>&bullet;</td>
             <td></td>
           </tr>
           <tr>
@@ -3417,8 +3441,8 @@
             <td></td>
             <td>per international unit</td>
             <td></td>
-            <td>1</td>
-            <td>1</td>
+            <td>&bullet;</td>
+            <td>&bullet;</td>
             <td></td>
           </tr>
           <tr>
@@ -3489,7 +3513,7 @@
             <td>/kg</td>
             <td>per kilogram body weight</td>
             <td></td>
-            <td>.001</td>
+            <td>0.001</td>
             <td>g-1</td>
             <td></td>
           </tr>
@@ -3530,21 +3554,12 @@
             <td></td>
           </tr>
           <tr>
-            <td>/mL</td>
-            <td></td>
-            <td>per milliliter</td>
-            <td/>
-            <td>1000000</td>
-            <td>m-3</td>
-            <td/>
-          </tr>
-          <tr>
             <td>[iU]/d</td>
             <td/>
             <td>international unit per day</td>
             <td/>
-            <td>1.15740740740741 &mult; 10<sup>-5</sup></td>
-            <td>s-1</td>
+            <td>&bullet;</td>
+            <td>&bullet;</td>
             <td/>
           </tr>
           <tr>
@@ -3552,8 +3567,8 @@
             <td/>
             <td>international unit per hour</td>
             <td/>
-            <td>0.000277777777777778</td>
-            <td>s-1</td>
+            <td>&bullet;</td>
+            <td>&bullet;</td>
             <td/>
           </tr>
           <tr>
@@ -3561,8 +3576,8 @@
             <td/>
             <td>international unit per kilogram</td>
             <td/>
-            <td>0.001</td>
-            <td>g-1</td>
+            <td>&bullet;</td>
+            <td>&bullet;</td>
             <td/>
           </tr>
           <tr>
@@ -3570,8 +3585,8 @@
             <td/>
             <td>international unit per liter</td>
             <td/>
-            <td>1000</td>
-            <td>m-3</td>
+            <td>&bullet;</td>
+            <td>&bullet;</td>
             <td/>
           </tr>
           <tr>
@@ -3579,8 +3594,8 @@
             <td/>
             <td>international unit per minute</td>
             <td/>
-            <td>0.0166666666666667</td>
-            <td>s-1</td>
+            <td>&bullet;</td>
+            <td>&bullet;</td>
             <td/>
           </tr>
           <tr>
@@ -3588,8 +3603,8 @@
             <td/>
             <td>international unit per milliliter</td>
             <td/>
-            <td>1000000</td>
-            <td>m-3</td>
+            <td>&bullet;</td>
+            <td>&bullet;</td>
             <td/>
           </tr>
           <tr>
@@ -3631,7 +3646,7 @@
           <tr>
             <td>10*3/mm3</td>
             <td>/nL</td>
-            <td>thousand cubic millimeter</td>
+            <td>thousand per cubic millimeter</td>
             <td>white blood cell count</td>
             <td>1000000000000</td>
             <td>m-3</td>
@@ -3757,7 +3772,7 @@
           <tr>
             <td>cm[H2O].s/L</td>
             <td>cm[H2O]/(L/s)</td>
-            <td>centimeter H20 per ( liter per second ) (centimeter H20 second per liter)</td>
+            <td>centimeter H2O per ( liter per second ) (centimeter H2O second per liter)</td>
             <td>mean pulmonary resistance</td>
             <td>98066500</td>
             <td>m-4.g.s-1</td>
@@ -3766,7 +3781,7 @@
           <tr>
             <td>cm[H2O]/(s.m)</td>
             <td>cm[H2O]/s/m</td>
-            <td>centimeter H20 per second and meter</td>
+            <td>centimeter H2O per second and meter</td>
             <td>pulmonary pressure time product</td>
             <td>98066.5</td>
             <td>m-2.g.s-3</td>
@@ -3793,7 +3808,7 @@
           <tr>
             <td>dm2/s2</td>
             <td/>
-            <td>square dekameter per square second</td>
+            <td>square decimeter per square second</td>
             <td/>
             <td>0.01</td>
             <td>m2.s-2</td>
@@ -3804,7 +3819,7 @@
             <td/>
             <td>femtogram</td>
             <td/>
-            <td>10-15</td>
+            <td>10<sup>-15</sup></td>
             <td>g</td>
             <td/>
           </tr>
@@ -3813,7 +3828,7 @@
             <td/>
             <td>femtoliter</td>
             <td/>
-            <td>10-18</td>
+            <td>10<sup>-18</sup></td>
             <td>m3</td>
             <td/>
           </tr>
@@ -3873,7 +3888,7 @@
           </tr>
           <tr>
             <td>g/(8.kg.h)</td>
-            <td>g/kg/(8.h) 125/h</td>
+            <td>g/kg/(8.h) 10*-3/(8.h)</td>
             <td>gram per kilogram and 8-hour shift</td>
             <td>mass dose rate per body mass</td>
             <td>3.47222222222222 &mult; 10<sup>-8</sup></td>
@@ -3887,6 +3902,7 @@
             <td>mass dose rate  per body mass</td>
             <td>1.15740740740741 &mult; 10<sup>-8</sup></td>
             <td>s-1</td>
+            <td/>
           </tr>
           <tr>
             <td>g/(kg.h)</td>
@@ -3955,7 +3971,7 @@
             <td>g/m2</td>
             <td/>
             <td>gram per square meter</td>
-            <td>mass does per body surface area</td>
+            <td>mass dose per body surface area</td>
             <td>1</td>
             <td>m-2.g</td>
             <td/>
@@ -4126,8 +4142,8 @@
             <td>kg/mol</td>
             <td/>
             <td>kilogram per mole</td>
-            <td/><!-- FIXME: there is something wrong with this as the number doesn't match what we had for the AMU -->
-            <td>1.66054018667494 &mult; 10<sup>-21</sup></td>
+            <td/><!-- Under the 2019 SI redefinition, 1 kg/mol (1000 g / N_A) differs slightly from 1000 u because the molar mass constant M_u is no longer exact. -->
+            <td>1.66053906717385 &mult; 10<sup>-21</sup></td>
             <td>g</td>
             <td/>
           </tr>
@@ -4208,7 +4224,7 @@
             <td/>
             <td>liter per kilogram</td>
             <td/>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>m3.g-1</td>
             <td/>
           </tr>
@@ -4262,8 +4278,8 @@
             <td/>
             <td>milli-international unit per milliliter</td>
             <td/>
-            <td>1000</td>
-            <td>m-3</td>
+            <td>&bullet;</td>
+            <td>&bullet;</td>
             <td/>
           </tr>
           <tr>
@@ -4304,7 +4320,7 @@
           </tr>
           <tr>
             <td>mbar.s/L</td>
-            <td>mbar/(L.s)</td>
+            <td>mbar/(L/s)</td>
             <td>millibar per (liter per second) = millibar second per liter</td>
             <td>expiratory resistance</td>
             <td>100000000</td>
@@ -4325,7 +4341,7 @@
             <td/>
             <td>milliequivalent per 8-hour shift</td>
             <td/>
-            <td>2.0910196875 &mult; 10<sup>16</sup></td>
+            <td>2.09102109722222 &mult; 10<sup>16</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4334,7 +4350,7 @@
             <td>meq/kg/(8.h)</td>
             <td>milliequivalent per kilogram and 8-hour shift</td>
             <td>dose rate per patient body mass</td>
-            <td>20910196875000</td>
+            <td>2.09102109722222 &mult; 10<sup>13</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4343,7 +4359,7 @@
             <td>meq/kg/d</td>
             <td>milliequivalent per kilogram per day</td>
             <td>dose rate per patient body mass</td>
-            <td>6970065625000</td>
+            <td>6.97007032407407 &mult; 10<sup>12</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4352,7 +4368,7 @@
             <td>meq/kg/h</td>
             <td>milliequivalent per kilogram per hour</td>
             <td>dose rate per patient body mass</td>
-            <td>167281575000000</td>
+            <td>1.67281687777778 &mult; 10<sup>14</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4361,7 +4377,7 @@
             <td>meq/kg/min</td>
             <td>milliequivalent per kilogram and minute</td>
             <td>dose rate per patient body mass</td>
-            <td>1.00368945 &mult; 10<sup>16</sup></td>
+            <td>1.00369012666667 &mult; 10<sup>16</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4370,7 +4386,7 @@
             <td/>
             <td>milliequivalent per day</td>
             <td/>
-            <td>6.970065625 &mult; 10<sup>15</sup></td>
+            <td>6.97007032407407 &mult; 10<sup>15</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4379,7 +4395,7 @@
             <td/>
             <td>milliequivalent per hour</td>
             <td/>
-            <td>1.67281575 &mult; 10<sup>17</sup></td>
+            <td>1.67281687777778 &mult; 10<sup>17</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4415,7 +4431,7 @@
             <td/>
             <td>milliequivalent per minute</td>
             <td/>
-            <td>1.00368945 &mult; 10<sup>19</sup></td>
+            <td>1.00369012666667 &mult; 10<sup>19</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4505,7 +4521,7 @@
             <td>10*-6</td>
             <td>milligram per kilogram</td>
             <td/>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>1</td>
             <td/>
           </tr>
@@ -4550,7 +4566,7 @@
             <td/>
             <td>milliliter</td>
             <td/>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>m3</td>
             <td/>
           </tr>
@@ -4559,7 +4575,7 @@
             <td>mL/m2</td>
             <td>milliliter per heartbeat per square meter</td>
             <td>ventricular stroke volume index</td>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>m</td>
             <td/>
           </tr>
@@ -4622,14 +4638,14 @@
             <td/>
             <td>milliliter per heartbeat</td>
             <td>stroke volume</td>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>m3</td>
             <td/>
           </tr>
           <tr>
             <td>mL/cm[H2O]</td>
             <td/>
-            <td>milliliter per centimeters H20</td>
+            <td>milliliter per centimeter H2O</td>
             <td>dynamic lung compliance</td>
             <td>1.01971621297793 &mult; 10<sup>-11</sup></td>
             <td>m4.g-1.s2</td>
@@ -4658,7 +4674,7 @@
             <td/>
             <td>milliliter per kilogram</td>
             <td>tidal volume per body mass</td>
-            <td>10-9</td>
+            <td>10<sup>-9</sup></td>
             <td>m3.g-1</td>
             <td/>
           </tr>
@@ -4667,7 +4683,7 @@
             <td/>
             <td>milliliter per square meter</td>
             <td>volume per patient body surface area</td>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>m</td>
             <td/>
           </tr>
@@ -4676,7 +4692,7 @@
             <td/>
             <td>milliliter per millibar</td>
             <td>dynamic lung compliance</td>
-            <td>10-11</td>
+            <td>10<sup>-11</sup></td>
             <td>m4.g-1.s2</td>
             <td/>
           </tr>
@@ -4694,7 +4710,7 @@
             <td/>
             <td>milliliter per second</td>
             <td/>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>m3.s-1</td>
             <td/>
           </tr>
@@ -4710,7 +4726,7 @@
           <tr>
             <td>mm/h</td>
             <td/>
-            <td>millimeter hour</td>
+            <td>millimeter per hour</td>
             <td/>
             <td>2.77777777777778 &mult; 10<sup>-7</sup></td>
             <td>m.s-1</td>
@@ -4730,7 +4746,7 @@
             <td/>
             <td>millimole per 8-hour shift</td>
             <td/>
-            <td>2.0910196875 &mult; 10<sup>16</sup></td>
+            <td>2.09102109722222 &mult; 10<sup>16</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4739,7 +4755,7 @@
             <td>mmol/kg/(8.h)</td>
             <td>millimole per kilogram and 8-hour shift</td>
             <td>molar dose rate per patient body mass</td>
-            <td>20910196875000</td>
+            <td>2.09102109722222 &mult; 10<sup>13</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4748,7 +4764,7 @@
             <td>mmol/kg/d</td>
             <td>millimole per kilogram and day</td>
             <td>molar dose rate per patient body mass</td>
-            <td>6970065625000</td>
+            <td>6.97007032407407 &mult; 10<sup>12</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4757,7 +4773,7 @@
             <td>mmol/kg/h</td>
             <td>millimole per kilogram and hour</td>
             <td>molar dose rate per patient body mass</td>
-            <td>167281575000000</td>
+            <td>1.67281687777778 &mult; 10<sup>14</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4766,7 +4782,7 @@
             <td>mmol/kg/min</td>
             <td>millimole per kilogram and minute</td>
             <td>molar dose rate per patient body mass</td>
-            <td>1.00368945 &mult; 10<sup>16</sup></td>
+            <td>1.00369012666667 &mult; 10<sup>16</sup></td>
             <td>g-1.s-1</td>
             <td/>
           </tr>
@@ -4775,7 +4791,7 @@
             <td/>
             <td>millimole per hour</td>
             <td/>
-            <td>1.67281575 &mult; 10<sup>17</sup></td>
+            <td>1.67281687777778 &mult; 10<sup>17</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4811,7 +4827,7 @@
             <td/>
             <td>millimole per minute</td>
             <td/>
-            <td>1.00368945 &mult; 10<sup>19</sup></td>
+            <td>1.00369012666667 &mult; 10<sup>19</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -4910,7 +4926,7 @@
             <td/>
             <td>nanogram</td>
             <td/>
-            <td>10-9</td>
+            <td>10<sup>-9</sup></td>
             <td>g</td>
             <td/>
           </tr>
@@ -4982,7 +4998,7 @@
             <td/>
             <td>nanogram per kilogram</td>
             <td>mass dose per patient body mass</td>
-            <td>10-12</td>
+            <td>10<sup>-12</sup></td>
             <td>1</td>
             <td/>
           </tr>
@@ -4991,7 +5007,7 @@
             <td/>
             <td>nanogram per liter</td>
             <td/>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>m-3.g</td>
             <td/>
           </tr>
@@ -5000,7 +5016,7 @@
             <td/>
             <td>nanogram per square meter</td>
             <td>mass dose per patient body surface area</td>
-            <td>10-9</td>
+            <td>10<sup>-9</sup></td>
             <td>m-2.g</td>
             <td/>
           </tr>
@@ -5027,7 +5043,7 @@
             <td/>
             <td>nanogram per second</td>
             <td/>
-            <td>10-9</td>
+            <td>10<sup>-9</sup></td>
             <td>g.s-1</td>
             <td/>
           </tr>
@@ -5045,7 +5061,7 @@
             <td/>
             <td>nanometer</td>
             <td/>
-            <td>10-9</td>
+            <td>10<sup>-9</sup></td>
             <td>m</td>
             <td/>
           </tr>
@@ -5063,7 +5079,7 @@
             <td/>
             <td>nanosecond</td>
             <td/>
-            <td>10-9</td>
+            <td>10<sup>-9</sup></td>
             <td>s</td>
             <td/>
           </tr>
@@ -5099,7 +5115,7 @@
             <td/>
             <td>picoampere</td>
             <td/>
-            <td>10-12</td>
+            <td>10<sup>-12</sup></td>
             <td>s-1.C</td>
             <td/>
           </tr>
@@ -5108,7 +5124,7 @@
             <td/>
             <td>picogram</td>
             <td/>
-            <td>10-12</td>
+            <td>10<sup>-12</sup></td>
             <td>g</td>
             <td/>
           </tr>
@@ -5117,7 +5133,7 @@
             <td/>
             <td>picogram per liter</td>
             <td/>
-            <td>10-9</td>
+            <td>10<sup>-9</sup></td>
             <td>m-3.g</td>
             <td/>
           </tr>
@@ -5126,7 +5142,7 @@
             <td/>
             <td>picogram per milliliter</td>
             <td/>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>m-3.g</td>
             <td/>
           </tr>
@@ -5144,7 +5160,7 @@
             <td/>
             <td>picometer</td>
             <td/>
-            <td>10-12</td>
+            <td>10<sup>-12</sup></td>
             <td>m</td>
             <td/>
           </tr>
@@ -5162,7 +5178,7 @@
             <td/>
             <td>picosecond</td>
             <td/>
-            <td>10-12</td>
+            <td>10<sup>-12</sup></td>
             <td>s</td>
             <td/>
           </tr>
@@ -5171,7 +5187,7 @@
             <td/>
             <td>picotesla</td>
             <td/>
-            <td>10-9</td>
+            <td>10<sup>-9</sup></td>
             <td>g.s-1.C-1</td>
             <td/>
           </tr>
@@ -5180,8 +5196,8 @@
             <td/>
             <td>micro international unit</td>
             <td/>
-            <td>10-6</td>
-            <td>1</td>
+            <td>&bullet;</td>
+            <td>&bullet;</td>
             <td/>
           </tr>
           <tr>
@@ -5198,7 +5214,7 @@
             <td/>
             <td>microgram</td>
             <td/>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>g</td>
             <td/>
           </tr>
@@ -5261,7 +5277,7 @@
             <td/>
             <td>microgram per gram</td>
             <td/>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>1</td>
             <td/>
           </tr>
@@ -5279,7 +5295,7 @@
             <td/>
             <td>microgram per kilogram</td>
             <td/>
-            <td>10-9</td>
+            <td>10<sup>-9</sup></td>
             <td>1</td>
             <td/>
           </tr>
@@ -5306,7 +5322,7 @@
             <td/>
             <td>microgram per square meter</td>
             <td>mass dose per patient body surface area</td>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>m-2.g</td>
             <td/>
           </tr>
@@ -5333,7 +5349,7 @@
             <td/>
             <td>micrometer</td>
             <td/>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>m</td>
             <td/>
           </tr>
@@ -5351,7 +5367,7 @@
             <td/>
             <td>micromole per day</td>
             <td/>
-            <td>6970065625000</td>
+            <td>6.97007032407407 &mult; 10<sup>12</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -5369,7 +5385,7 @@
             <td/>
             <td>micromole per minute</td>
             <td/>
-            <td>1.00368945 &mult; 10<sup>16</sup></td>
+            <td>1.00369012666667 &mult; 10<sup>16</sup></td>
             <td>s-1</td>
             <td/>
           </tr>
@@ -5378,7 +5394,7 @@
             <td/>
             <td>microsecond</td>
             <td/>
-            <td>10-6</td>
+            <td>10<sup>-6</sup></td>
             <td>s</td>
             <td/>
           </tr>
