@@ -8,6 +8,8 @@ The UCUM website is [https://ucum.org](https://ucum.org). Artifacts within this 
 
 [Regenstrief Institute](https://www.regenstrief.org) and the [UCUM Committee](https://ucum.org/docs/advisors) are excited to announce the release of UCUM version 2.3, now available from the [UCUM website](https://ucum.org) and UCUM's [GitHub repository](https://github.com/ucum-org/ucum).
 
+This version does not contain substantive updates to the UCUM License. However, finer points of the License are under active review, especially as it relates to the definition of derivative works. We anticipate an update in early 2027.
+
 ### Notable changes
 * Added Shore hardness scales #164
 * Added debye unit #396
